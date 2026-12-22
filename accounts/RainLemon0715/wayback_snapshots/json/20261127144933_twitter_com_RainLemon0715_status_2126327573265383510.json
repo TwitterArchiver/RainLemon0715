@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2126231943536836957",
+    "created_at": "2026-11-27T14:49:33.000Z",
+    "display_text_range": [
+      14,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T15:49:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126327573265383510"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1944674675227054081",
+          "start": 0,
+          "username": "chengqing198"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126327573265383510",
+    "in_reply_to_user_id": "1944674675227054081",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126231943536836957",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chengqing198 哇塞"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2126231943536836957",
+        "created_at": "2026-11-27T14:49:33.000Z",
+        "display_text_range": [
+          14,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:49:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126327573265383510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1944674675227054081",
+              "start": 0,
+              "username": "chengqing198"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126327573265383510",
+        "in_reply_to_user_id": "1944674675227054081",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126231943536836957",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chengqing198 哇塞"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1944674675227054081",
+        "conversation_id": "2126231943536836957",
+        "created_at": "2026-11-27T08:29:33.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:29:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126231943536836957"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MinakoOikawa/s…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/MinakoOikawa/status/2126226222367858777",
+              "start": 12,
+              "url": "https://t.co/pzCXwYAsZH"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "765e433145f71368"
+        },
+        "id": "2126231943536836957",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 516,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126226222367858777",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好诶！被岛娘回关了😭😭 https://t.co/pzCXwYAsZH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2126327573265383510",
+        "name": "妤蓁🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5502,
+          "following_count": 375,
+          "like_count": 8739,
+          "listed_count": 4,
+          "media_count": 422,
+          "tweet_count": 2930
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-14T08:26:02.000Z",
+        "description": "术后mtf 推特最权威渴术咨询\n生态学读博中 生态系统服务 碳汇核算 移动行为学\n昆虫 两爬 摄影 自然教育 研学规划师\n薄肌炼成中 战未来",
+        "id": "1944674675227054081",
+        "is_identity_verified": false,
+        "location": "🚪zfb 88 128 168 288 488 1088",
+        "most_recent_tweet_id": "2126287355502113083",
+        "name": "🍥酸奶大福🍥",
+        "pinned_tweet_id": "2017963789057237413",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944674675227054081/1790760630",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013281816107458560/U2_eBVQM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10888,
+          "following_count": 223,
+          "like_count": 279,
+          "listed_count": 50,
+          "media_count": 427,
+          "tweet_count": 1793
+        },
+        "url": "",
+        "username": "chengqing198",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115973841789071360"
+      ]
+    },
+    "author_id": "1791585754755350528",
+    "conversation_id": "2115973859895824815",
+    "created_at": "2026-10-30T01:07:35.000Z",
+    "display_text_range": [
+      0,
+      151
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T02:07:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115973859895824815"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/nMKg75Kmot",
+          "end": 175,
+          "expanded_url": "https://x.com/RainLemon0715/status/2115973859895824815/photo/1",
+          "media_key": "3_2115973841789071360",
+          "start": 152,
+          "url": "https://t.co/nMKg75Kmot"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115973859895824815",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115973841789071360"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "就\n昨天背着我的这个包，在学校里溜达（下午干完活的时候）\n突然有两个留学生（女）好像注意到了我，过来拍了我一下，然后一句“Are you a transgender girl?”给我干懵了。。。\n我:y...yes...\n然后她俩把包上的骄傲旗的挂件和女同旗挂件只给我看了看，笑了笑就走了\nemmmmm\n我只能说还好不是国人认出来的（）\n要是国人，第二天我这里就会出现以下传言:“哎，你知道吗xx学院那个谁好像是人妖啊”\n“据说这种人都是变态，心理扭曲的gay”\n“太危险了赶紧让他滚”\n“赶紧和学校还有导员说，学校里可不能有这种变态出现啊”"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "就\n昨天背着我的这个包，在学校里溜达（下午干完活的时候）\n突然有两个留学生（女）好像注意到了我，过来拍了我一下，然后一句“Are you a transgender girl?”给我干懵了。。。\n我:y...yes...\n然后她俩把包上的骄傲旗的挂件和女同旗挂件只给我看了看，笑了笑就走了\nemmmmm https://t.co/nMKg75Kmot"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2115973841789071360",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV1y_4nbMAAepbQ.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115973841789071360"
+          ]
+        },
+        "author_id": "1791585754755350528",
+        "conversation_id": "2115973859895824815",
+        "created_at": "2026-10-30T01:07:35.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T02:07:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115973859895824815"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nMKg75Kmot",
+              "end": 175,
+              "expanded_url": "https://x.com/RainLemon0715/status/2115973859895824815/photo/1",
+              "media_key": "3_2115973841789071360",
+              "start": 152,
+              "url": "https://t.co/nMKg75Kmot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115973859895824815",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115973841789071360"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "就\n昨天背着我的这个包，在学校里溜达（下午干完活的时候）\n突然有两个留学生（女）好像注意到了我，过来拍了我一下，然后一句“Are you a transgender girl?”给我干懵了。。。\n我:y...yes...\n然后她俩把包上的骄傲旗的挂件和女同旗挂件只给我看了看，笑了笑就走了\nemmmmm\n我只能说还好不是国人认出来的（）\n要是国人，第二天我这里就会出现以下传言:“哎，你知道吗xx学院那个谁好像是人妖啊”\n“据说这种人都是变态，心理扭曲的gay”\n“太危险了赶紧让他滚”\n“赶紧和学校还有导员说，学校里可不能有这种变态出现啊”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "就\n昨天背着我的这个包，在学校里溜达（下午干完活的时候）\n突然有两个留学生（女）好像注意到了我，过来拍了我一下，然后一句“Are you a transgender girl?”给我干懵了。。。\n我:y...yes...\n然后她俩把包上的骄傲旗的挂件和女同旗挂件只给我看了看，笑了笑就走了\nemmmmm https://t.co/nMKg75Kmot"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2115973859895824815",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2111770991395574143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5203,
+          "following_count": 338,
+          "like_count": 8471,
+          "listed_count": 4,
+          "media_count": 382,
+          "tweet_count": 2729
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

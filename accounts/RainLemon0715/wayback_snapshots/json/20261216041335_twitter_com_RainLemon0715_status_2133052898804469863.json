@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2132893377490465247",
+    "created_at": "2026-12-16T04:13:35.000Z",
+    "display_text_range": [
+      26,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-16T05:13:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133052898804469863"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2047509590661894144",
+          "start": 0,
+          "username": "cYzFCMC"
+        },
+        {
+          "end": 25,
+          "id": "2070186740552445952",
+          "start": 9,
+          "username": "buildwithrajath"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133052898804469863",
+    "in_reply_to_user_id": "2047509590661894144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133043957001306500",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cYzFCMC @buildwithrajath 他放屁\n听他胡说"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2132893377490465247",
+        "created_at": "2026-12-16T04:13:35.000Z",
+        "display_text_range": [
+          26,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T05:13:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133052898804469863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2047509590661894144",
+              "start": 0,
+              "username": "cYzFCMC"
+            },
+            {
+              "end": 25,
+              "id": "2070186740552445952",
+              "start": 9,
+              "username": "buildwithrajath"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133052898804469863",
+        "in_reply_to_user_id": "2047509590661894144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133043957001306500",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cYzFCMC @buildwithrajath 他放屁\n听他胡说"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2047509590661894144",
+        "conversation_id": "2132893377490465247",
+        "created_at": "2026-12-16T03:38:04.000Z",
+        "display_text_range": [
+          32,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-16T04:38:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133043957001306500"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1791585754755350528",
+              "start": 0,
+              "username": "RainLemon0715"
+            },
+            {
+              "end": 31,
+              "id": "2070186740552445952",
+              "start": 15,
+              "username": "buildwithrajath"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133043957001306500",
+        "in_reply_to_user_id": "1791585754755350528",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133040875064398293",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RainLemon0715 @buildwithrajath instant不是说不会消耗额度吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Les｜持证含糖，hrt21.1.8，大证2026.11.30｜家长态度不明｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“Never say goodbye！永不告别，永不再见！”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 103,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "未来，新生",
+        "most_recent_tweet_id": "2133052898804469863",
+        "name": "妤蓁🍥",
+        "pinned_tweet_id": "2130913405162930617",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5584,
+          "following_count": 415,
+          "like_count": 8984,
+          "listed_count": 5,
+          "media_count": 443,
+          "tweet_count": 3076
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-24T02:55:31.000Z",
+        "description": "",
+        "id": "2047509590661894144",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133043957001306500",
+        "name": "cYzFCMC",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047509852269031424/raVmxBRY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 41,
+          "like_count": 298,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 76
+        },
+        "url": "",
+        "username": "cYzFCMC",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-25T17:01:53.000Z",
+        "description": "SDE\nCharalabs ~ $10k MRR\n🚀 Building AI SaaS in public\n🤖 Sharing what I learn along the way\n📈 My Target 🎯 $1M ARR",
+        "id": "2070186740552445952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133046331627413881",
+        "name": "Rajath Gowda",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2070186740552445952/1783242840",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070203003966193664/oKcHFoxu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2734,
+          "following_count": 937,
+          "like_count": 7071,
+          "listed_count": 14,
+          "media_count": 163,
+          "tweet_count": 10077
+        },
+        "url": "",
+        "username": "buildwithrajath",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2127625990545330479",
+    "created_at": "2026-12-02T06:25:59.000Z",
+    "display_text_range": [
+      30,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T07:25:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128012787771392247"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2011037397652516864",
+          "start": 0,
+          "username": "yswang342772"
+        },
+        {
+          "end": 29,
+          "id": "1624556678858395648",
+          "start": 14,
+          "username": "mikumi_huihui3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128012787771392247",
+    "in_reply_to_user_id": "2011037397652516864",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127982258804191541",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yswang342772 @mikumi_huihui3 呜呜羡慕姐姐"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2127625990545330479",
+        "created_at": "2026-12-02T06:25:59.000Z",
+        "display_text_range": [
+          30,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T07:25:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128012787771392247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2011037397652516864",
+              "start": 0,
+              "username": "yswang342772"
+            },
+            {
+              "end": 29,
+              "id": "1624556678858395648",
+              "start": 14,
+              "username": "mikumi_huihui3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128012787771392247",
+        "in_reply_to_user_id": "2011037397652516864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127982258804191541",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yswang342772 @mikumi_huihui3 呜呜羡慕姐姐"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2011037397652516864",
+        "conversation_id": "2127625990545330479",
+        "created_at": "2026-12-02T04:24:41.000Z",
+        "display_text_range": [
+          31,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T05:24:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127982258804191541"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1791585754755350528",
+              "start": 0,
+              "username": "RainLemon0715"
+            },
+            {
+              "end": 30,
+              "id": "1624556678858395648",
+              "start": 15,
+              "username": "mikumi_huihui3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127982258804191541",
+        "in_reply_to_user_id": "1791585754755350528",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127976626046791849",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RainLemon0715 @mikumi_huihui3 串一下"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8，大证2026.11.30｜家长态度不明｜|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 117,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "未来，新生",
+        "most_recent_tweet_id": "2128012787771392247",
+        "name": "妤蓁🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5531,
+          "following_count": 395,
+          "like_count": 8827,
+          "listed_count": 5,
+          "media_count": 426,
+          "tweet_count": 2979
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-13T11:27:57.000Z",
+        "description": "北京术后mtf，1998年生，2015年srs，某厂牛马",
+        "id": "2011037397652516864",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2127982258804191541",
+        "name": "七两",
+        "pinned_tweet_id": "2127795572681908606",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109981545733992449/foGF-Muh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 6,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "yswang342772",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-11T23:51:47.000Z",
+        "description": "买糖🍬/HRT咨询🍥\nTelegram：https://t.co/mhMUnF6GNe和https://t.co/ky5CMMh9NW\n微信：DXW2157056288\nQQ：2157056288\n21|心理委员|依存症|mtf|xyn|二次元|特别粘人",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 43,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 20,
+                "url": "https://t.co/mhMUnF6GNe"
+              },
+              {
+                "display_url": "t.me/kazami_chiaki",
+                "end": 67,
+                "expanded_url": "http://t.me/kazami_chiaki",
+                "start": 44,
+                "url": "https://t.co/ky5CMMh9NW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 23,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 0,
+                "url": "https://t.co/mhMUnF6GNe"
+              }
+            ]
+          }
+        },
+        "id": "1624556678858395648",
+        "is_identity_verified": false,
+        "location": "广东韶关，同类可面基❤️",
+        "most_recent_tweet_id": "2127985861908210089",
+        "name": "惠惠🏳️‍⚧️(糖🍬商)(中二病mtf)",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1624556678858395648/1788723973",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096686309930840064/uDxcUaLO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2054,
+          "following_count": 375,
+          "like_count": 887,
+          "listed_count": 2,
+          "media_count": 125,
+          "tweet_count": 748
+        },
+        "url": "https://t.co/mhMUnF6GNe",
+        "username": "mikumi_huihui3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

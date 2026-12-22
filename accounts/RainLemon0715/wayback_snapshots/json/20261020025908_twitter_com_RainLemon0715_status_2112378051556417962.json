@@ -1,0 +1,499 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112378017540620288"
+      ]
+    },
+    "author_id": "1791585754755350528",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10024011738",
+          "name": "Apple - iPhone"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Technology and computing",
+          "id": "848920371311001600",
+          "name": "Technology"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "description": "Mobile",
+          "id": "848985956778561538",
+          "name": "Mobile"
+        }
+      }
+    ],
+    "conversation_id": "2112344919067214077",
+    "created_at": "2026-10-20T02:59:08.000Z",
+    "display_text_range": [
+      8,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T03:59:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112378051556417962"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "562680597",
+          "start": 0,
+          "username": "leijun"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cgzqRyU13X",
+          "end": 53,
+          "expanded_url": "https://x.com/RainLemon0715/status/2112378051556417962/photo/1",
+          "media_key": "3_2112378017540620288",
+          "start": 30,
+          "url": "https://t.co/cgzqRyU13X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112378051556417962",
+    "in_reply_to_user_id": "562680597",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112378017540620288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112344919067214077",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@leijun 雷总你的小米终于可以完美对标iPhone了 https://t.co/cgzqRyU13X"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1363,
+        "media_key": "3_2112378017540620288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCsnXbaQAAwH_T.jpg",
+        "width": 1154
+      },
+      {
+        "height": 1500,
+        "media_key": "3_2112344865308856320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVCOdpva0AAOeoB.jpg",
+        "width": 2000
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112378017540620288"
+          ]
+        },
+        "author_id": "1791585754755350528",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2112344919067214077",
+        "created_at": "2026-10-20T02:59:08.000Z",
+        "display_text_range": [
+          8,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T03:59:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112378051556417962"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "562680597",
+              "start": 0,
+              "username": "leijun"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cgzqRyU13X",
+              "end": 53,
+              "expanded_url": "https://x.com/RainLemon0715/status/2112378051556417962/photo/1",
+              "media_key": "3_2112378017540620288",
+              "start": 30,
+              "url": "https://t.co/cgzqRyU13X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112378051556417962",
+        "in_reply_to_user_id": "562680597",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112378017540620288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112344919067214077",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@leijun 雷总你的小米终于可以完美对标iPhone了 https://t.co/cgzqRyU13X"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112344865308856320"
+          ]
+        },
+        "author_id": "562680597",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "for types of exercises& fitness and moves, e.g., yoga, crunches, squats ",
+              "id": "162",
+              "name": "Exercise & fitness"
+            },
+            "entity": {
+              "description": "Exercises",
+              "id": "872554146750017536",
+              "name": "Exercises"
+            }
+          }
+        ],
+        "conversation_id": "2112344919067214077",
+        "created_at": "2026-10-20T00:47:28.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T01:47:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112344919067214077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jWC3wCAYAc",
+              "end": 79,
+              "expanded_url": "https://x.com/leijun/status/2112344919067214077/photo/1",
+              "media_key": "3_2112344865308856320",
+              "start": 56,
+              "url": "https://t.co/jWC3wCAYAc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112344919067214077",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112344865308856320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3168,
+          "like_count": 40,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "Tuesday, October 20.\nGym check-in. 30th time this year. https://t.co/jWC3wCAYAc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2112378051556417962",
+        "name": "🍥雨檬&妤蓁🏳️‍⚧️🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2111770991395574143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108776332746473472/NOfFgVTb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5078,
+          "following_count": 338,
+          "like_count": 8319,
+          "listed_count": 3,
+          "media_count": 372,
+          "tweet_count": 2656
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1384363472259928071/zXb55Bwo_bigger.jpg",
+          "description": "Xiaomi",
+          "url": "https://twitter.com/Xiaomi",
+          "user_id": [
+            "377228272"
+          ]
+        },
+        "created_at": "2012-04-25T04:50:20.000Z",
+        "description": "Founder and CEO of @Xiaomi \nPassion is the reason and the answer",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 19,
+                "username": "Xiaomi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mi.com/global/",
+                "end": 23,
+                "expanded_url": "https://www.mi.com/global/",
+                "start": 0,
+                "url": "https://t.co/U7O7Jwdubv"
+              }
+            ]
+          }
+        },
+        "id": "562680597",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112344919067214077",
+        "name": "Lei Jun",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/562680597/1631281561",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1814912966288199680/rc6ajkLT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 515091,
+          "following_count": 92,
+          "like_count": 2746,
+          "listed_count": 848,
+          "media_count": 1779,
+          "tweet_count": 3568
+        },
+        "url": "https://t.co/U7O7Jwdubv",
+        "username": "leijun",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2125571616348446972",
+    "created_at": "2026-11-28T03:38:57.000Z",
+    "display_text_range": [
+      15,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T04:38:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126521197957701958"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "767686264673951744",
+          "start": 0,
+          "username": "MarikoMishiro"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126521197957701958",
+    "in_reply_to_user_id": "767686264673951744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125571616348446972",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MarikoMishiro 有幸刷到过"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1198,
+        "media_key": "3_2125571606072451073",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-MHSya4AEOBtX.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1598,
+        "media_key": "3_2125571606038880256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-MHSqaoAAf9t5.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2125571616348446972",
+        "created_at": "2026-11-28T03:38:57.000Z",
+        "display_text_range": [
+          15,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:38:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126521197957701958"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "767686264673951744",
+              "start": 0,
+              "username": "MarikoMishiro"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126521197957701958",
+        "in_reply_to_user_id": "767686264673951744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125571616348446972",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MarikoMishiro 有幸刷到过"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125571606072451073",
+            "3_2125571606038880256"
+          ]
+        },
+        "author_id": "767686264673951744",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the Chinese New Year for all years. ",
+              "id": "1347140848870334468",
+              "name": "Chinese New Year"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Holidays",
+              "id": "847548225712119808",
+              "name": "Holidays"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291095284756357120",
+              "name": "Cultural events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversations for the Chinese New Year for all years. ",
+              "id": "1347140848870334468",
+              "name": "Chinese New Year"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          }
+        ],
+        "conversation_id": "2125571616348446972",
+        "created_at": "2026-11-25T12:45:39.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T13:45:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125571616348446972"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HzRRNhSBya",
+              "end": 159,
+              "expanded_url": "https://x.com/MarikoMishiro/status/2125571616348446972/photo/1",
+              "media_key": "3_2125571606072451073",
+              "start": 136,
+              "url": "https://t.co/HzRRNhSBya"
+            },
+            {
+              "display_url": "pic.x.com/HzRRNhSBya",
+              "end": 159,
+              "expanded_url": "https://x.com/MarikoMishiro/status/2125571616348446972/photo/2",
+              "media_key": "3_2125571606038880256",
+              "start": 136,
+              "url": "https://t.co/HzRRNhSBya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125571616348446972",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125571606072451073"
+          },
+          {
+            "media_key": "3_2125571606038880256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "给自己引个流吧，果然这个这个世界不炒作点噱头就没人理啊（哭）\n本人今年28岁，前程序员，供职合肥一家IT公司（没错，又是程序员）人生平平无奇，唯一高光，大概就是2025年春节时在知乎写过一篇回答《如何度过两年义务兵时间》\n介绍了一点自己的神奇经历，现在也有快百万浏览了。\n这篇帖子大概有些人看过，说实话，这篇回答下面氛围意外地好，以至于我一度都对国内对跨的态度产生了幻觉，加上自己也确实比较幸运，现实中总是被人照顾。\n我是十二三岁时就觉醒了，父母虽然保守，但是还算爱我，我出柜后就到处带我找医生，默许我HRT，虽然中间也干了件差点把我送走的逆天事（就是知乎帖子里那个），不过后面对我先斩后奏偷偷跑去手术这件事，也是不情不愿地接受了，然后跑来照顾躺在床上的我，总体来说还是一帆风顺的。术后改证也是父母找了关系（虽然说本来过程就合规合法手续齐全，不过两个老保总以为很难办）总之，我这些年总体来说一帆风顺的，出事总有人挡着。\n直到最近岛姐她的事情，才让我幡然醒悟，我只是生存在自己的封闭小圈子里被人保护地很好而已。（说起来，岛姐早年间还和我互关了，那时还不知道她是大神，真是与有荣焉）\n最后，自拍镇贴吧。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 250,
+          "impression_count": 110253,
+          "like_count": 974,
+          "quote_count": 10,
+          "reply_count": 82,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "给自己引个流吧，果然这个这个世界不炒作点噱头就没人理啊（哭）\n本人今年28岁，前程序员，供职合肥一家IT公司（没错，又是程序员）人生平平无奇，唯一高光，大概就是2025年春节时在知乎写过一篇回答《如何度过两年义务兵时间》\n介绍了一点自己的神奇经历，现在也有快百万浏览了。 https://t.co/HzRRNhSBya"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2126521197957701958",
+        "name": "妤蓁🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5504,
+          "following_count": 377,
+          "like_count": 8757,
+          "listed_count": 5,
+          "media_count": 424,
+          "tweet_count": 2942
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-08-22T11:34:03.000Z",
+        "description": "术后MTF/纯良无害好女孩，天真无邪小茉莉！",
+        "id": "767686264673951744",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126396816484958361",
+        "name": "未白 茉莉子🏳️‍🌈",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/767686264673951744/1688916946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124806903465459712/o7la6wNg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1869,
+          "following_count": 43,
+          "like_count": 329,
+          "listed_count": 7,
+          "media_count": 4,
+          "tweet_count": 252
+        },
+        "url": "",
+        "username": "MarikoMishiro",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

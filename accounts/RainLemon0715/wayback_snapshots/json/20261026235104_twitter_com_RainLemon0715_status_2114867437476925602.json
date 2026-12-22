@@ -1,0 +1,335 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2114745234189959664",
+    "created_at": "2026-10-26T23:51:04.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T00:51:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114867437476925602"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1511456285430099972",
+          "start": 0,
+          "username": "ChonkyLotus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114867437476925602",
+    "in_reply_to_user_id": "1511456285430099972",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114745234189959664",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ChonkyLotus 😭，看不得这个"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2114734724455251969",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVkMBw1WwAEOBq2.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2114745234189959664",
+        "created_at": "2026-10-26T23:51:04.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T00:51:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114867437476925602"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1511456285430099972",
+              "start": 0,
+              "username": "ChonkyLotus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114867437476925602",
+        "in_reply_to_user_id": "1511456285430099972",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114745234189959664",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ChonkyLotus 😭，看不得这个"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114734724455251969"
+          ]
+        },
+        "author_id": "1511456285430099972",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Family and Life Stages",
+              "id": "864925500627484672",
+              "name": "Family and life stages"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Moms",
+              "id": "847545709800767488",
+              "name": "Motherhood"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Moms",
+              "id": "847545709800767488",
+              "name": "Motherhood"
+            }
+          }
+        ],
+        "conversation_id": "2114745234189959664",
+        "created_at": "2026-10-26T15:45:28.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T16:45:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114745234189959664"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3lBhxbwO3f",
+              "end": 299,
+              "expanded_url": "https://x.com/ChonkyLotus/status/2114745234189959664/photo/1",
+              "media_key": "3_2114734724455251969",
+              "start": 276,
+              "url": "https://t.co/3lBhxbwO3f"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114745234189959664",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114734724455251969"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "I have great news, both of my parents are happy and supportive of me being a Trans woman. We hugged. 🥺 💕\n\nThey smiled so much and so did I at the moment of our reunion. They told me they like how I look and that I sound really happy compared to the past.\n\nMy mom proceeded to explain how she thinks I need to get a longer skirt because she is afraid men on the street might catcall me.\n\nMy dad was explaining that he doesn't understand goth/alternative fashion, but he approved of it as long as I 'm happy being myself.\n\nHowever, sometimes when they talk to me they still refer to me as their \"son\" or \"Hijo\" instead of \"daughter\" or \"Hija\", but when I point it out they apologize and proceed to explain that it might take them some time to get fully used to it. I think they are trying their best, maybe it's a process to adapt. What do you think?\n\nThank you so much for all the possitive comments on my posts earlier, I didn't sleep much. I was too nervous preparing for the worst and woke up multiple times during the night.\n\nAll went well and is going well so far.\n\nBtw, my mom and dad said hi. I will show them the comments later, so please say hi to them 😊"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 149,
+          "impression_count": 20581,
+          "like_count": 2488,
+          "quote_count": 2,
+          "reply_count": 191,
+          "retweet_count": 157
+        },
+        "reply_settings": "everyone",
+        "text": "I have great news, both of my parents are happy and supportive of me being a Trans woman. We hugged. 🥺 💕\n\nThey smiled so much and so did I at the moment of our reunion. They told me they like how I look and that I sound really happy compared to the past.\n\nMy mom proceeded to https://t.co/3lBhxbwO3f"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2114867437476925602",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2111770991395574143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5152,
+          "following_count": 337,
+          "like_count": 8412,
+          "listed_count": 3,
+          "media_count": 377,
+          "tweet_count": 2676
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/1372643278378663940/fV2U3iEi_bigger.jpg",
+          "description": "UwU Market",
+          "url": "https://twitter.com/shopuwumarket",
+          "user_id": [
+            "1372642714924298240"
+          ]
+        },
+        "created_at": "2022-04-05T21:30:58.000Z",
+        "description": "⛧ Pop sounds ⛧ Exhausted 24:7 ⛧ Lunch 12:30 ⛧\n🏳️‍⚧️ ➜ Giantess DragonCat Vtuber | https://t.co/OM9ddKeSIL\n🎨 ➜ #ChonkyLotusArt\n✨ ➜ Twitch/YT/GSupps Partner",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 125,
+                "start": 110,
+                "tag": "ChonkyLotusArt"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "chonkylotus.carrd.co",
+                "end": 105,
+                "expanded_url": "http://chonkylotus.carrd.co",
+                "start": 82,
+                "url": "https://t.co/OM9ddKeSIL"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "twitch.tv/chonkylotus",
+                "end": 23,
+                "expanded_url": "https://www.twitch.tv/chonkylotus",
+                "start": 0,
+                "url": "https://t.co/0jHjc5jZCx"
+              }
+            ]
+          }
+        },
+        "id": "1511456285430099972",
+        "is_identity_verified": false,
+        "location": "ChonkyLotusBusiness@gmail.com",
+        "most_recent_tweet_id": "2114816359804674341",
+        "name": "ChonkyLotus ⛧🏳️‍⚧️ : Bottom Giantess 🜏",
+        "pinned_tweet_id": "2110860048528265629",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1511456285430099972/1792164061",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104234307359252480/SWlgzvSr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 58095,
+          "following_count": 777,
+          "like_count": 27993,
+          "listed_count": 169,
+          "media_count": 2826,
+          "tweet_count": 11809
+        },
+        "url": "https://t.co/0jHjc5jZCx",
+        "username": "ChonkyLotus",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109141902000070657"
+      ]
+    },
+    "author_id": "1791585754755350528",
+    "conversation_id": "2109141910665535704",
+    "created_at": "2026-10-11T04:39:52.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T05:39:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109141910665535704"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/K3zHaIVgwa",
+          "end": 53,
+          "expanded_url": "https://x.com/RainLemon0715/status/2109141910665535704/photo/1",
+          "media_key": "3_2109141902000070657",
+          "start": 30,
+          "url": "https://t.co/K3zHaIVgwa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109141910665535704",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109141902000070657"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "慢慢来，也没关系\n\n变好的过程，从来都不是一件轻松的事情。\n\n有时候，我会因为自己的不够优秀而感到焦虑，会因为暂时无法抵达理想中的生活而感到难过，也会在漫长的等待里，一遍又一遍地怀疑自己。我渴望成为更好的自己，渴望拥有想要的人生，渴望有一天能够坦然地面对镜子里的自己，不再因为那些无法改变的过去而感到遗憾。\n\n可是，人生本来就是一场漫长的旅途。没有谁能够一夜之间脱胎换骨，也没有谁能在每一个阶段都活得从容而坚定。\n\n我想，我应该学着对自己宽容一点。\n\n允许自己偶尔脆弱，允许自己暂时落后，允许自己在疲惫的时候停下来喘一口气。那些没有完成的目标，那些尚未实现的愿望，那些需要时间才能愈合的伤口，都不应该成为我否定自己的理由。\n\n我依然会努力。为了想要的生活，为了心中的理想，为了那个期待已久的未来，也为了有一天能够真正地拥抱自己。\n\n我想继续学习，继续成长，继续积攒奔向远方的勇气。我想一点一点地靠近理想中的自己，认真生活，认真爱人，也认真地爱自己。\n\n如果有一天，我又觉得前路漫长，请记得，别急着责怪自己。看看来时的路吧，看看那个曾经那么辛苦，却依然没有放弃希望的自己。\n\n我不必今天就成为理想中的模样。\n\n我只需要比昨天多一点勇气，比昨天多一点耐心，在力所能及的范围内，再向前走一点点。\n\n愿未来的我，能够拥有自己选择的人生，能够自由地表达自己，能够坦然地爱与被爱。愿我不再总是为了生存而耗尽力气，也能有余裕去欣赏沿途的风景，去感受生活里那些细小却真实的幸福。\n\n而在那一天到来之前，请不要忘记善待现在的自己。\n\n因为未来值得期待，而此刻的我，也同样值得被珍惜。\n\n妤蓁，写于2026.10.11"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "慢慢来，也没关系\n\n变好的过程，从来都不是一件轻松的事情。 https://t.co/K3zHaIVgwa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109141902000070657",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUUtYpmbIAEpcxk.jpg",
+        "width": 1624
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109141902000070657"
+          ]
+        },
+        "author_id": "1791585754755350528",
+        "conversation_id": "2109141910665535704",
+        "created_at": "2026-10-11T04:39:52.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:39:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109141910665535704"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/K3zHaIVgwa",
+              "end": 53,
+              "expanded_url": "https://x.com/RainLemon0715/status/2109141910665535704/photo/1",
+              "media_key": "3_2109141902000070657",
+              "start": 30,
+              "url": "https://t.co/K3zHaIVgwa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109141910665535704",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109141902000070657"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "慢慢来，也没关系\n\n变好的过程，从来都不是一件轻松的事情。\n\n有时候，我会因为自己的不够优秀而感到焦虑，会因为暂时无法抵达理想中的生活而感到难过，也会在漫长的等待里，一遍又一遍地怀疑自己。我渴望成为更好的自己，渴望拥有想要的人生，渴望有一天能够坦然地面对镜子里的自己，不再因为那些无法改变的过去而感到遗憾。\n\n可是，人生本来就是一场漫长的旅途。没有谁能够一夜之间脱胎换骨，也没有谁能在每一个阶段都活得从容而坚定。\n\n我想，我应该学着对自己宽容一点。\n\n允许自己偶尔脆弱，允许自己暂时落后，允许自己在疲惫的时候停下来喘一口气。那些没有完成的目标，那些尚未实现的愿望，那些需要时间才能愈合的伤口，都不应该成为我否定自己的理由。\n\n我依然会努力。为了想要的生活，为了心中的理想，为了那个期待已久的未来，也为了有一天能够真正地拥抱自己。\n\n我想继续学习，继续成长，继续积攒奔向远方的勇气。我想一点一点地靠近理想中的自己，认真生活，认真爱人，也认真地爱自己。\n\n如果有一天，我又觉得前路漫长，请记得，别急着责怪自己。看看来时的路吧，看看那个曾经那么辛苦，却依然没有放弃希望的自己。\n\n我不必今天就成为理想中的模样。\n\n我只需要比昨天多一点勇气，比昨天多一点耐心，在力所能及的范围内，再向前走一点点。\n\n愿未来的我，能够拥有自己选择的人生，能够自由地表达自己，能够坦然地爱与被爱。愿我不再总是为了生存而耗尽力气，也能有余裕去欣赏沿途的风景，去感受生活里那些细小却真实的幸福。\n\n而在那一天到来之前，请不要忘记善待现在的自己。\n\n因为未来值得期待，而此刻的我，也同样值得被珍惜。\n\n妤蓁，写于2026.10.11"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "慢慢来，也没关系\n\n变好的过程，从来都不是一件轻松的事情。 https://t.co/K3zHaIVgwa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我曾踏足山巅，也曾进入低谷，二者都使我受益良多”（兼职糖果商人哦）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 113,
+                "start": 104,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2109141910665535704",
+        "name": "🍥雨檬&妤蓁🏳️‍⚧️🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2105912773410795966",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108776332746473472/NOfFgVTb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5022,
+          "following_count": 335,
+          "like_count": 8465,
+          "listed_count": 4,
+          "media_count": 352,
+          "tweet_count": 2608
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

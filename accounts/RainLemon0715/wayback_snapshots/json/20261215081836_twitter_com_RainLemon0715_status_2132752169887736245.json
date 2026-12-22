@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2132736564103131486",
+    "created_at": "2026-12-15T08:18:36.000Z",
+    "display_text_range": [
+      10,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T09:18:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132752169887736245"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1882671462210998272",
+          "start": 0,
+          "username": "HosinoEJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132752169887736245",
+    "in_reply_to_user_id": "1882671462210998272",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132736564103131486",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HosinoEJ 去开hrt嘛"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 962,
+        "media_key": "3_2132736544079511552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZkAlk1agAAyUBr.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2132736564103131486",
+        "created_at": "2026-12-15T08:18:36.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T09:18:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132752169887736245"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1882671462210998272",
+              "start": 0,
+              "username": "HosinoEJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132752169887736245",
+        "in_reply_to_user_id": "1882671462210998272",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132736564103131486",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HosinoEJ 去开hrt嘛"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132736544079511552"
+          ]
+        },
+        "author_id": "1882671462210998272",
+        "conversation_id": "2132736564103131486",
+        "created_at": "2026-12-15T07:16:35.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T08:16:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132736564103131486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LyeRIxBhn8",
+              "end": 39,
+              "expanded_url": "https://x.com/HosinoEJ/status/2132736564103131486/photo/1",
+              "media_key": "3_2132736544079511552",
+              "start": 16,
+              "url": "https://t.co/LyeRIxBhn8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132736564103131486",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132736544079511552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 173,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "掛上潘老師的號了\n星野手都在抖 https://t.co/LyeRIxBhn8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Les｜持证含糖，hrt21.1.8，大证2026.11.30｜家长态度不明｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“Never say goodbye！永不告别，永不再见！”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 103,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "未来，新生",
+        "most_recent_tweet_id": "2132752169887736245",
+        "name": "妤蓁🍥",
+        "pinned_tweet_id": "2130913405162930617",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5554,
+          "following_count": 416,
+          "like_count": 8966,
+          "listed_count": 5,
+          "media_count": 441,
+          "tweet_count": 3061
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-24T06:07:32.000Z",
+        "description": "https://t.co/mUAaffuBHz 站長 |藍v互關（僅trans和lesbian\ncardSpot：https://t.co/WXSwopk0ps",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "MTF.LGBT",
+                "end": 23,
+                "expanded_url": "http://MTF.LGBT",
+                "start": 0,
+                "url": "https://t.co/mUAaffuBHz"
+              },
+              {
+                "display_url": "cardspot.mtf.lgbt/@HosinoNeko",
+                "end": 80,
+                "expanded_url": "https://cardspot.mtf.lgbt/@HosinoNeko",
+                "start": 57,
+                "url": "https://t.co/WXSwopk0ps"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mtf.lgbt",
+                "end": 23,
+                "expanded_url": "https://mtf.lgbt",
+                "start": 0,
+                "url": "https://t.co/zzskjhUpGu"
+              }
+            ]
+          }
+        },
+        "id": "1882671462210998272",
+        "is_identity_verified": false,
+        "location": "TaiPei",
+        "most_recent_tweet_id": "2132751284931580384",
+        "name": "HosinoNeko",
+        "pinned_tweet_id": "2104926841668768056",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882671462210998272/1744719573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125788212186824704/PXbjDtZ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1410,
+          "following_count": 686,
+          "like_count": 5471,
+          "listed_count": 3,
+          "media_count": 1127,
+          "tweet_count": 5604
+        },
+        "url": "https://t.co/zzskjhUpGu",
+        "username": "HosinoEJ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

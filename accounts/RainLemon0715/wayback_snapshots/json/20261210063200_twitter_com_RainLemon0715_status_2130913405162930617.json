@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130913385164443648",
+        "3_2130913392739422209",
+        "3_2130913398607245312"
+      ]
+    },
+    "author_id": "1791585754755350528",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2130913405162930617",
+    "created_at": "2026-12-10T06:32:00.000Z",
+    "display_text_range": [
+      0,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T07:32:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130913405162930617"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6Di60JtRcV",
+          "end": 137,
+          "expanded_url": "https://x.com/RainLemon0715/status/2130913405162930617/photo/1",
+          "media_key": "3_2130913385164443648",
+          "start": 114,
+          "url": "https://t.co/6Di60JtRcV"
+        },
+        {
+          "display_url": "pic.x.com/6Di60JtRcV",
+          "end": 137,
+          "expanded_url": "https://x.com/RainLemon0715/status/2130913405162930617/photo/2",
+          "media_key": "3_2130913392739422209",
+          "start": 114,
+          "url": "https://t.co/6Di60JtRcV"
+        },
+        {
+          "display_url": "pic.x.com/6Di60JtRcV",
+          "end": 137,
+          "expanded_url": "https://x.com/RainLemon0715/status/2130913405162930617/photo/3",
+          "media_key": "3_2130913398607245312",
+          "start": 114,
+          "url": "https://t.co/6Di60JtRcV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130913405162930617",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2130913385164443648"
+      },
+      {
+        "media_key": "3_2130913392739422209"
+      },
+      {
+        "media_key": "3_2130913398607245312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "🍋 关于我\n妤蓁，是未来的新名字，现在也可以这样叫我，当然大家也可以叫我檬檬/雨檬！\n是一个有点慢热、偶尔碎碎念的超大只猫猫，也是一个非常可爱的女孩子哦！\n有可爱的温柔的老婆，也有向往的生活。\n喜欢温柔的人，也喜欢温柔的世界。\n比起成为多么了不起的人，更希望有一天能自在地做自己，过上平凡、安稳而幸福的生活。\n🎵 兴趣爱好\n• maimai DX \n• 喜欢猫猫、可爱的东西，以及女孩子之间温柔的贴贴日常\n• 喜欢写作、历史，脑洞和创造属于自己的小世界（究极明粉，可以骂我我不反驳）\nAI 爱好者，正在学习编程、探索大模型与数字化技术。\n\n🌱关于生活\n人生还在加载中，偶尔卡顿，偶尔报错，但还在努力更新版本。\n有开心的事会分享，有奇奇怪怪的想法也会碎碎念。\n（哎呀其实就是把X当朋友圈发，基本上朋友圈发什么X同步发什么）\n咱不是什么完美的大人，只是一个还在成长、认真寻找自己位置的普通女孩子。\n\n💌 群聊欢迎（1群是闲聊群，2群嘛...嘿嘿）\n欢迎同类、音游人、技术宅、猫猫爱好者来交朋友！（当然也有可爱xyn需要的糖果喵），可以买一些当资助咱做开发了🥺）\n可以聊音游、AI、编程、生活，也可以什么正经事都不聊，只是一起发发癫、贴贴、分享今天遇到的小事。\n\n赞赏码有好心人看到可以给咱些嘛🥺🥺\n想买好吃的，也想要好看的小裙子（呜哇T﹏T檬饿饿~要饭饭😭😭）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "🍋 关于我\n妤蓁，是未来的新名字，现在也可以这样叫我，当然大家也可以叫我檬檬/雨檬！\n是一个有点慢热、偶尔碎碎念的超大只猫猫，也是一个非常可爱的女孩子哦！\n有可爱的温柔的老婆，也有向往的生活。\n喜欢温柔的人，也喜欢温柔的世界。 https://t.co/6Di60JtRcV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1382,
+        "media_key": "3_2130913385164443648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZKGbwnaEAAS0Q0.jpg",
+        "width": 1382
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2130913392739422209",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZKGcM1bEAEri16.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2740,
+        "media_key": "3_2130913398607245312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZKGcisa8AANz-r.jpg",
+        "width": 1541
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130913385164443648",
+            "3_2130913392739422209",
+            "3_2130913398607245312"
+          ]
+        },
+        "author_id": "1791585754755350528",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2130913405162930617",
+        "created_at": "2026-12-10T06:32:00.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T07:32:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130913405162930617"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6Di60JtRcV",
+              "end": 137,
+              "expanded_url": "https://x.com/RainLemon0715/status/2130913405162930617/photo/1",
+              "media_key": "3_2130913385164443648",
+              "start": 114,
+              "url": "https://t.co/6Di60JtRcV"
+            },
+            {
+              "display_url": "pic.x.com/6Di60JtRcV",
+              "end": 137,
+              "expanded_url": "https://x.com/RainLemon0715/status/2130913405162930617/photo/2",
+              "media_key": "3_2130913392739422209",
+              "start": 114,
+              "url": "https://t.co/6Di60JtRcV"
+            },
+            {
+              "display_url": "pic.x.com/6Di60JtRcV",
+              "end": 137,
+              "expanded_url": "https://x.com/RainLemon0715/status/2130913405162930617/photo/3",
+              "media_key": "3_2130913398607245312",
+              "start": 114,
+              "url": "https://t.co/6Di60JtRcV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130913405162930617",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130913385164443648"
+          },
+          {
+            "media_key": "3_2130913392739422209"
+          },
+          {
+            "media_key": "3_2130913398607245312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🍋 关于我\n妤蓁，是未来的新名字，现在也可以这样叫我，当然大家也可以叫我檬檬/雨檬！\n是一个有点慢热、偶尔碎碎念的超大只猫猫，也是一个非常可爱的女孩子哦！\n有可爱的温柔的老婆，也有向往的生活。\n喜欢温柔的人，也喜欢温柔的世界。\n比起成为多么了不起的人，更希望有一天能自在地做自己，过上平凡、安稳而幸福的生活。\n🎵 兴趣爱好\n• maimai DX \n• 喜欢猫猫、可爱的东西，以及女孩子之间温柔的贴贴日常\n• 喜欢写作、历史，脑洞和创造属于自己的小世界（究极明粉，可以骂我我不反驳）\nAI 爱好者，正在学习编程、探索大模型与数字化技术。\n\n🌱关于生活\n人生还在加载中，偶尔卡顿，偶尔报错，但还在努力更新版本。\n有开心的事会分享，有奇奇怪怪的想法也会碎碎念。\n（哎呀其实就是把X当朋友圈发，基本上朋友圈发什么X同步发什么）\n咱不是什么完美的大人，只是一个还在成长、认真寻找自己位置的普通女孩子。\n\n💌 群聊欢迎（1群是闲聊群，2群嘛...嘿嘿）\n欢迎同类、音游人、技术宅、猫猫爱好者来交朋友！（当然也有可爱xyn需要的糖果喵），可以买一些当资助咱做开发了🥺）\n可以聊音游、AI、编程、生活，也可以什么正经事都不聊，只是一起发发癫、贴贴、分享今天遇到的小事。\n\n赞赏码有好心人看到可以给咱些嘛🥺🥺\n想买好吃的，也想要好看的小裙子（呜哇T﹏T檬饿饿~要饭饭😭😭）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🍋 关于我\n妤蓁，是未来的新名字，现在也可以这样叫我，当然大家也可以叫我檬檬/雨檬！\n是一个有点慢热、偶尔碎碎念的超大只猫猫，也是一个非常可爱的女孩子哦！\n有可爱的温柔的老婆，也有向往的生活。\n喜欢温柔的人，也喜欢温柔的世界。 https://t.co/6Di60JtRcV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Les｜持证含糖，hrt21.1.8，大证2026.11.30｜家长态度不明｜|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 117,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "未来，新生",
+        "most_recent_tweet_id": "2130913405162930617",
+        "name": "妤蓁🍥",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5549,
+          "following_count": 410,
+          "like_count": 8920,
+          "listed_count": 5,
+          "media_count": 440,
+          "tweet_count": 3044
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

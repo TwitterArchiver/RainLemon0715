@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2116023069949272410",
+    "created_at": "2026-10-30T04:23:08.000Z",
+    "display_text_range": [
+      0,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T05:23:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116023069949272410"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kojimaboss/sta…",
+          "end": 98,
+          "expanded_url": "https://twitter.com/kojimaboss/status/2115959695173419080",
+          "start": 75,
+          "url": "https://t.co/uHc9W4EnTK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116023069949272410",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115959695173419080",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "看到gaygay老大爷紫薇而且塞的是sixgod的好笑程度200%\n急诊医生是跨女的好笑程度1500%\n（话说偷偷给大爷塞一盒补佳乐）\n大爷该怎么办 https://t.co/uHc9W4EnTK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2734,
+        "media_key": "3_2115959681508327424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV1mHpdaQAApouX.jpg",
+        "width": 2385
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2116023069949272410",
+        "created_at": "2026-10-30T04:23:08.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T05:23:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116023069949272410"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kojimaboss/sta…",
+              "end": 98,
+              "expanded_url": "https://twitter.com/kojimaboss/status/2115959695173419080",
+              "start": 75,
+              "url": "https://t.co/uHc9W4EnTK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116023069949272410",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115959695173419080",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "看到gaygay老大爷紫薇而且塞的是sixgod的好笑程度200%\n急诊医生是跨女的好笑程度1500%\n（话说偷偷给大爷塞一盒补佳乐）\n大爷该怎么办 https://t.co/uHc9W4EnTK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115959681508327424"
+          ]
+        },
+        "author_id": "2053166119406731264",
+        "conversation_id": "2115959695173419080",
+        "created_at": "2026-10-30T00:11:18.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T01:11:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115959695173419080"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wlSAto8mdn",
+              "end": 114,
+              "expanded_url": "https://x.com/kojimaboss/status/2115959695173419080/photo/1",
+              "media_key": "3_2115959681508327424",
+              "start": 91,
+              "url": "https://t.co/wlSAto8mdn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115959695173419080",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115959681508327424"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1083,
+          "like_count": 21,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "昨天值班，又被急诊叫去会诊，本来很困的，结果外科那边来了个直肠异物的，凑个热闹🤣好家伙，65岁的阿伯这个年纪还玩得这么花的😅围观了一下，肛肠外科佬掏了十来分钟，一瓶six god😑 https://t.co/wlSAto8mdn"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2116023069949272410",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2111770991395574143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5215,
+          "following_count": 338,
+          "like_count": 8472,
+          "listed_count": 4,
+          "media_count": 382,
+          "tweet_count": 2730
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-09T17:32:48.000Z",
+        "description": "🏳️‍⚧️90后大龄MTF&Trans-les\n🍥持证含糖GAHT🍬2026.03.06💊\n❤️已通关大证2026.09.16(暂不考虑手术)\n👩‍👩‍👦已婚有崽👩‍❤️‍💋‍👩丨毕业多年医学牲👩‍🔬丨\n【B站】渡辺美優紀メ😘",
+        "id": "2053166119406731264",
+        "is_identity_verified": false,
+        "location": "广东广州",
+        "most_recent_tweet_id": "2116021738337096152",
+        "name": "わ藜缦に🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2113946554637906337",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111476311910682624/bLgcrVuH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1020,
+          "following_count": 111,
+          "like_count": 90,
+          "listed_count": 2,
+          "media_count": 23,
+          "tweet_count": 255
+        },
+        "url": "",
+        "username": "kojimaboss",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2121280535725310076",
+    "created_at": "2026-11-13T16:34:25.000Z",
+    "display_text_range": [
+      0,
+      151
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:34:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121280535725310076"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2121280535725310076",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "Q:你今天走出性别焦虑了吗\nA:没有\nA:我想当男娘了\nQ:why?\nA:如果我是男娘，我有学历，有大厂要，还不会因为住的地方没电梯而被外卖员嫌弃（美团里面改成先生，立马正常给我配速）\n你们没有看错，这是真实发生的事情\n我爱人（术娘）的原话\n山东\n上次给老婆点外卖标称女士，外卖员态度傲慢让我自己下去取\n然后\n打电话（我用的男声）\n外卖员立刻就立马没脾气了疯狂道歉\n然后直接就送上来了\n赤裸裸的性别歧视"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "Q:你今天走出性别焦虑了吗\nA:没有\nA:我想当男娘了\nQ:why?\nA:如果我是男娘，我有学历，有大厂要，还不会因为住的地方没电梯而被外卖员嫌弃（美团里面改成先生，立马正常给我配速）\n你们没有看错，这是真实发生的事情\n我爱人（术娘）的原话\n山东\n上次给老婆点外卖标称女士，外卖员态度傲慢让我自己下去取"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2121280535725310076",
+        "created_at": "2026-11-13T16:34:25.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:34:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121280535725310076"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121280535725310076",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "Q:你今天走出性别焦虑了吗\nA:没有\nA:我想当男娘了\nQ:why?\nA:如果我是男娘，我有学历，有大厂要，还不会因为住的地方没电梯而被外卖员嫌弃（美团里面改成先生，立马正常给我配速）\n你们没有看错，这是真实发生的事情\n我爱人（术娘）的原话\n山东\n上次给老婆点外卖标称女士，外卖员态度傲慢让我自己下去取\n然后\n打电话（我用的男声）\n外卖员立刻就立马没脾气了疯狂道歉\n然后直接就送上来了\n赤裸裸的性别歧视"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Q:你今天走出性别焦虑了吗\nA:没有\nA:我想当男娘了\nQ:why?\nA:如果我是男娘，我有学历，有大厂要，还不会因为住的地方没电梯而被外卖员嫌弃（美团里面改成先生，立马正常给我配速）\n你们没有看错，这是真实发生的事情\n我爱人（术娘）的原话\n山东\n上次给老婆点外卖标称女士，外卖员态度傲慢让我自己下去取"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2121280535725310076",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5396,
+          "following_count": 349,
+          "like_count": 8511,
+          "listed_count": 4,
+          "media_count": 406,
+          "tweet_count": 2825
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

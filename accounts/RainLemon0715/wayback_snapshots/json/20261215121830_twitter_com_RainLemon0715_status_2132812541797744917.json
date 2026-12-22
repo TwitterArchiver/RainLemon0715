@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2132722805116735682",
+    "created_at": "2026-12-15T12:18:30.000Z",
+    "display_text_range": [
+      27,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T13:18:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132812541797744917"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1907031442103943168",
+          "start": 0,
+          "username": "hoshinemu123"
+        },
+        {
+          "end": 26,
+          "id": "2104613534231621632",
+          "start": 14,
+          "username": "negi_mk39xx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132812541797744917",
+    "in_reply_to_user_id": "1907031442103943168",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132731490496831524",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hoshinemu123 @negi_mk39xx 还有校友欸"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2132722805116735682",
+        "created_at": "2026-12-15T12:18:30.000Z",
+        "display_text_range": [
+          27,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T13:18:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132812541797744917"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1907031442103943168",
+              "start": 0,
+              "username": "hoshinemu123"
+            },
+            {
+              "end": 26,
+              "id": "2104613534231621632",
+              "start": 14,
+              "username": "negi_mk39xx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132812541797744917",
+        "in_reply_to_user_id": "1907031442103943168",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132731490496831524",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hoshinemu123 @negi_mk39xx 还有校友欸"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1907031442103943168",
+        "conversation_id": "2132722805116735682",
+        "created_at": "2026-12-15T06:56:26.000Z",
+        "display_text_range": [
+          13,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T07:56:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132731490496831524"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2104613534231621632",
+              "start": 0,
+              "username": "negi_mk39xx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132731490496831524",
+        "in_reply_to_user_id": "2104613534231621632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 128,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132722805116735682",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@negi_mk39xx 对面那楼我疫情时候住过哈哈哈"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Les｜持证含糖，hrt21.1.8，大证2026.11.30｜家长态度不明｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“Never say goodbye！永不告别，永不再见！”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 103,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "未来，新生",
+        "most_recent_tweet_id": "2132812541797744917",
+        "name": "妤蓁🍥",
+        "pinned_tweet_id": "2130913405162930617",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5556,
+          "following_count": 416,
+          "like_count": 8976,
+          "listed_count": 5,
+          "media_count": 441,
+          "tweet_count": 3067
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-01T11:25:12.000Z",
+        "description": "梦想是成为女侠客。\n“我曾淋我来时雪，亦将长歌去时晖……”\n星眠的生活号，不定期推音乐＆美术作品。可以问我虚拟歌姬与音乐制作相关的事情，这方面我了解的比较多。古风狂热爱好者，音乐策划&末流词作，汉服袍子。茶啊冲居士。没更新推文是因为我现实里活得很好。\n八大处手术群及相关信息请私信。\n主页头图：Likeer",
+        "id": "1907031442103943168",
+        "is_identity_verified": false,
+        "location": "修仙界",
+        "most_recent_tweet_id": "2132731490496831524",
+        "name": "星眠子",
+        "pinned_tweet_id": "2103698817036243164",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1907031442103943168/1797306994",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2132690461689274368/AKOGQkEM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6174,
+          "following_count": 3438,
+          "like_count": 5706,
+          "listed_count": 9,
+          "media_count": 1255,
+          "tweet_count": 13016
+        },
+        "url": "",
+        "username": "hoshinemu123",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T16:50:16.000Z",
+        "description": "一只笨葱🌱，会倒栽和猫猫叫🐱，会涩涩和发电⚡咕噜咕噜咕噜咕\nMtF HRT 24.1.31 | SRS 26.2.14 | 抑郁焦虑双相 | 视力残障 | 在校女大 | 独立开发者 | 抚蒂魔 | 拉拉 最好的姐姐 @RrkWM10400",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 119,
+                "start": 108,
+                "username": "RrkWM10400"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "snowmiku-home.top/ask",
+                "end": 23,
+                "expanded_url": "https://snowmiku-home.top/ask",
+                "start": 0,
+                "url": "https://t.co/sdlYqlFhdJ"
+              }
+            ]
+          }
+        },
+        "id": "2104613534231621632",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2132779832400576584",
+        "name": "酱葱🌈",
+        "pinned_tweet_id": "2116218277764771922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104613534231621632/1791751036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109382848407097344/IpB3HrcS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1677,
+          "following_count": 91,
+          "like_count": 575,
+          "listed_count": 7,
+          "media_count": 54,
+          "tweet_count": 477
+        },
+        "url": "https://t.co/sdlYqlFhdJ",
+        "username": "negi_mk39xx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

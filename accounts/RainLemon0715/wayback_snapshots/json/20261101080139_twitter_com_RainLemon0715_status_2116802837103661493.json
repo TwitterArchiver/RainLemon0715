@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116802819613478913",
+        "3_2116802824919244800",
+        "3_2116802830870904832"
+      ]
+    },
+    "author_id": "1791585754755350528",
+    "conversation_id": "2116802837103661493",
+    "created_at": "2026-11-01T08:01:39.000Z",
+    "display_text_range": [
+      0,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T09:01:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116802837103661493"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/n2y60bYHqZ",
+          "end": 147,
+          "expanded_url": "https://x.com/RainLemon0715/status/2116802837103661493/photo/1",
+          "media_key": "3_2116802819613478913",
+          "start": 124,
+          "url": "https://t.co/n2y60bYHqZ"
+        },
+        {
+          "display_url": "pic.x.com/n2y60bYHqZ",
+          "end": 147,
+          "expanded_url": "https://x.com/RainLemon0715/status/2116802837103661493/photo/1",
+          "media_key": "3_2116802824919244800",
+          "start": 124,
+          "url": "https://t.co/n2y60bYHqZ"
+        },
+        {
+          "display_url": "pic.x.com/n2y60bYHqZ",
+          "end": 147,
+          "expanded_url": "https://x.com/RainLemon0715/status/2116802837103661493/photo/1",
+          "media_key": "3_2116802830870904832",
+          "start": 124,
+          "url": "https://t.co/n2y60bYHqZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116802837103661493",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116802819613478913"
+      },
+      {
+        "media_key": "3_2116802824919244800"
+      },
+      {
+        "media_key": "3_2116802830870904832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "🍋 关于我\n现在是一名MtF🏳️‍⚧️/Lee\n这里是妤蓁，也可以叫我檬檬/雨檬！\n是一个有点慢热、偶尔碎碎念、时不时猫猫化的女孩子。喜欢温柔的人，也喜欢温柔的世界。比起成为多么了不起的人，更希望有一天能自在地做自己，过上平凡、安稳而幸福的生活。\n咱喜欢一句话“我欲穿花寻路，直入白云深处，浩气展虹霓。”\n\n🎵 兴趣爱好\n• maimai DX \n• 喜欢猫猫、可爱的东西，以及女孩子之间温柔的贴贴日常\n• 喜欢写作、脑洞和创造属于自己的小世界\nAI 爱好者，正在学习编程、探索大模型与数字化技术。\n\n🌱 关于生活\n人生还在加载中，偶尔卡顿，偶尔报错，但还在努力更新版本。\n有开心的事会分享，有奇奇怪怪的想法也会碎碎念。\n不是什么完美的大人，只是一个还在成长、认真寻找自己位置的普通女孩子。\n\n💌 群聊欢迎（1群是闲聊群，2群嘛...嘿嘿）\n欢迎同类、音游人、技术宅、猫猫爱好者来交朋友！（当然也有可爱xyn需要的糖果喵），可以买一些当资助咱做开发了🥺）\n可以聊音游、AI、编程、生活，也可以什么正经事都不聊，只是一起发发癫、贴贴、分享今天遇到的小事。\n\n赞赏码有好心人看到可以给咱些嘛🥺🥺\n想买好吃的（呜哇T﹏T檬饿饿~要饭饭😭）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "🍋 关于我\n现在是一名MtF🏳️‍⚧️/Lee\n这里是妤蓁，也可以叫我檬檬/雨檬！\n是一个有点慢热、偶尔碎碎念、时不时猫猫化的女孩子。喜欢温柔的人，也喜欢温柔的世界。比起成为多么了不起的人，更希望有一天能自在地做自己，过上平凡、安稳而幸福的生活。 https://t.co/n2y60bYHqZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1382,
+        "media_key": "3_2116802819613478913",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWBk8vqbUAE4YCl.jpg",
+        "width": 1382
+      },
+      {
+        "height": 2740,
+        "media_key": "3_2116802824919244800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWBk9Dba4AAF92q.jpg",
+        "width": 1541
+      },
+      {
+        "height": 2740,
+        "media_key": "3_2116802830870904832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWBk9ZmaAAAwRiU.jpg",
+        "width": 1541
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116802819613478913",
+            "3_2116802824919244800",
+            "3_2116802830870904832"
+          ]
+        },
+        "author_id": "1791585754755350528",
+        "conversation_id": "2116802837103661493",
+        "created_at": "2026-11-01T08:01:39.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T09:01:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116802837103661493"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/n2y60bYHqZ",
+              "end": 147,
+              "expanded_url": "https://x.com/RainLemon0715/status/2116802837103661493/photo/1",
+              "media_key": "3_2116802819613478913",
+              "start": 124,
+              "url": "https://t.co/n2y60bYHqZ"
+            },
+            {
+              "display_url": "pic.x.com/n2y60bYHqZ",
+              "end": 147,
+              "expanded_url": "https://x.com/RainLemon0715/status/2116802837103661493/photo/1",
+              "media_key": "3_2116802824919244800",
+              "start": 124,
+              "url": "https://t.co/n2y60bYHqZ"
+            },
+            {
+              "display_url": "pic.x.com/n2y60bYHqZ",
+              "end": 147,
+              "expanded_url": "https://x.com/RainLemon0715/status/2116802837103661493/photo/1",
+              "media_key": "3_2116802830870904832",
+              "start": 124,
+              "url": "https://t.co/n2y60bYHqZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116802837103661493",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116802819613478913"
+          },
+          {
+            "media_key": "3_2116802824919244800"
+          },
+          {
+            "media_key": "3_2116802830870904832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🍋 关于我\n现在是一名MtF🏳️‍⚧️/Lee\n这里是妤蓁，也可以叫我檬檬/雨檬！\n是一个有点慢热、偶尔碎碎念、时不时猫猫化的女孩子。喜欢温柔的人，也喜欢温柔的世界。比起成为多么了不起的人，更希望有一天能自在地做自己，过上平凡、安稳而幸福的生活。\n咱喜欢一句话“我欲穿花寻路，直入白云深处，浩气展虹霓。”\n\n🎵 兴趣爱好\n• maimai DX \n• 喜欢猫猫、可爱的东西，以及女孩子之间温柔的贴贴日常\n• 喜欢写作、脑洞和创造属于自己的小世界\nAI 爱好者，正在学习编程、探索大模型与数字化技术。\n\n🌱 关于生活\n人生还在加载中，偶尔卡顿，偶尔报错，但还在努力更新版本。\n有开心的事会分享，有奇奇怪怪的想法也会碎碎念。\n不是什么完美的大人，只是一个还在成长、认真寻找自己位置的普通女孩子。\n\n💌 群聊欢迎（1群是闲聊群，2群嘛...嘿嘿）\n欢迎同类、音游人、技术宅、猫猫爱好者来交朋友！（当然也有可爱xyn需要的糖果喵），可以买一些当资助咱做开发了🥺）\n可以聊音游、AI、编程、生活，也可以什么正经事都不聊，只是一起发发癫、贴贴、分享今天遇到的小事。\n\n赞赏码有好心人看到可以给咱些嘛🥺🥺\n想买好吃的（呜哇T﹏T檬饿饿~要饭饭😭）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🍋 关于我\n现在是一名MtF🏳️‍⚧️/Lee\n这里是妤蓁，也可以叫我檬檬/雨檬！\n是一个有点慢热、偶尔碎碎念、时不时猫猫化的女孩子。喜欢温柔的人，也喜欢温柔的世界。比起成为多么了不起的人，更希望有一天能自在地做自己，过上平凡、安稳而幸福的生活。 https://t.co/n2y60bYHqZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2116802837103661493",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2111770991395574143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5356,
+          "following_count": 342,
+          "like_count": 8529,
+          "listed_count": 4,
+          "media_count": 387,
+          "tweet_count": 2771
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

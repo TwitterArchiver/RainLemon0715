@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2127262926918836274",
+    "created_at": "2026-11-30T09:46:57.000Z",
+    "display_text_range": [
+      13,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T10:46:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127338586114785415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2044769426365468672",
+          "start": 0,
+          "username": "xuelingziqi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127338586114785415",
+    "in_reply_to_user_id": "2044769426365468672",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127335604782588073",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xuelingziqi 诶欸，要面基嘛"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2127335591562153984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXQcw0bkAAFZGG.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2127262926918836274",
+        "created_at": "2026-11-30T09:46:57.000Z",
+        "display_text_range": [
+          13,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:46:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127338586114785415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2044769426365468672",
+              "start": 0,
+              "username": "xuelingziqi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127338586114785415",
+        "in_reply_to_user_id": "2044769426365468672",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127335604782588073",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xuelingziqi 诶欸，要面基嘛"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127335591562153984"
+          ]
+        },
+        "author_id": "2044769426365468672",
+        "conversation_id": "2127262926918836274",
+        "created_at": "2026-11-30T09:35:06.000Z",
+        "display_text_range": [
+          15,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:35:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127335604782588073"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1791585754755350528",
+              "start": 0,
+              "username": "RainLemon0715"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WWvMeVqKOo",
+              "end": 50,
+              "expanded_url": "https://x.com/xuelingziqi/status/2127335604782588073/photo/1",
+              "media_key": "3_2127335591562153984",
+              "start": 27,
+              "url": "https://t.co/WWvMeVqKOo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127335604782588073",
+        "in_reply_to_user_id": "1791585754755350528",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127335591562153984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127262926918836274",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RainLemon0715 羡慕呢 狐狐请你吃板板 https://t.co/WWvMeVqKOo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2127338586114785415",
+        "name": "妤蓁🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5512,
+          "following_count": 380,
+          "like_count": 8778,
+          "listed_count": 5,
+          "media_count": 426,
+          "tweet_count": 2954
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-16T13:26:48.000Z",
+        "description": "出产日期：2008.12.3 Hrt🍥日期：2026.11.18 狐狐没有证…狐也想拿小证证…\n在2026年11月初从衡水市一所高中辍学 父母同意狐狐做狐狐喜欢做的事并希望可以自己规划人生 并在狐狐资金短缺时给狐狐转钱 但是hrt狐爸狐妈并不知情 目前在北京工作\n狐狐也想找同类面基…是丑狐 是胖狐\n狐是非极端群体！",
+        "id": "2044769426365468672",
+        "is_identity_verified": false,
+        "location": "北京",
+        "most_recent_tweet_id": "2127336215527735417",
+        "name": "雪玲梓柒🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044769426365468672/1795922374",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113593381599449088/fgJ6JjNs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53,
+          "following_count": 273,
+          "like_count": 156,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "xuelingziqi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

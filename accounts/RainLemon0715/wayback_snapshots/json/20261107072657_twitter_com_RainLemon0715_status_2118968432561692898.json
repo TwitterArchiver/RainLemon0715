@@ -1,0 +1,134 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2118968432561692898",
+    "created_at": "2026-11-07T07:26:57.000Z",
+    "display_text_range": [
+      0,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T08:26:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118968432561692898"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118968432561692898",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "活了快20年才从朋友身上学到可以没有负担的剩饭，不用考虑其他，吃不下就可以不要吃，就这么一件普通的小事，想明白的瞬间真的是突然间醍醐灌顶，那种灵魂一击的感觉，当时坐在那里我举着筷子像是突然脑子开窍的同时又像是当头一棒，很矛盾又奇妙，嘲笑自己可笑悲哀又开心轻松于以后可以有剩饭的选择，虽然还不能完全做到每次吃不下就不要吃，但不会再压力自己强撑吃完，以前吃到吐的情况再也没有了，吃撑到吃药难受好几个小时不能躺下睡觉的情况也几乎快没有了，想不通怎么会有我这种对吃东西没有认知的傻子，并且无知无觉的过这么多年"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 2,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "活了快20年才从朋友身上学到可以没有负担的剩饭，不用考虑其他，吃不下就可以不要吃，就这么一件普通的小事，想明白的瞬间真的是突然间醍醐灌顶，那种灵魂一击的感觉，当时坐在那里我举着筷子像是突然脑子开窍的同时又像是当头一棒，很矛盾又奇妙，嘲笑自己可笑悲哀又开心轻松于以后可以有剩饭的选择，"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2118968432561692898",
+        "created_at": "2026-11-07T07:26:57.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T08:26:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118968432561692898"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118968432561692898",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "活了快20年才从朋友身上学到可以没有负担的剩饭，不用考虑其他，吃不下就可以不要吃，就这么一件普通的小事，想明白的瞬间真的是突然间醍醐灌顶，那种灵魂一击的感觉，当时坐在那里我举着筷子像是突然脑子开窍的同时又像是当头一棒，很矛盾又奇妙，嘲笑自己可笑悲哀又开心轻松于以后可以有剩饭的选择，虽然还不能完全做到每次吃不下就不要吃，但不会再压力自己强撑吃完，以前吃到吐的情况再也没有了，吃撑到吃药难受好几个小时不能躺下睡觉的情况也几乎快没有了，想不通怎么会有我这种对吃东西没有认知的傻子，并且无知无觉的过这么多年"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "活了快20年才从朋友身上学到可以没有负担的剩饭，不用考虑其他，吃不下就可以不要吃，就这么一件普通的小事，想明白的瞬间真的是突然间醍醐灌顶，那种灵魂一击的感觉，当时坐在那里我举着筷子像是突然脑子开窍的同时又像是当头一棒，很矛盾又奇妙，嘲笑自己可笑悲哀又开心轻松于以后可以有剩饭的选择，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2118968432561692898",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5393,
+          "following_count": 345,
+          "like_count": 8558,
+          "listed_count": 4,
+          "media_count": 396,
+          "tweet_count": 2794
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

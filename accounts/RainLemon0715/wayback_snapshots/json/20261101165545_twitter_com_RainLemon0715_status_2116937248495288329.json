@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2116934067463856128"
+      ]
+    },
+    "author_id": "1791585754755350528",
+    "conversation_id": "2116937248495288329",
+    "created_at": "2026-11-01T16:55:45.000Z",
+    "display_text_range": [
+      0,
+      247
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T17:55:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116937248495288329"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 225,
+          "start": 212,
+          "tag": "VideoEditing"
+        },
+        {
+          "end": 236,
+          "start": 226,
+          "tag": "FirstEdit"
+        },
+        {
+          "end": 247,
+          "start": 237,
+          "tag": "AnimeEdit"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/9Qy4CguOIt",
+          "end": 271,
+          "expanded_url": "https://x.com/RainLemon0715/status/2116937248495288329/video/1",
+          "media_key": "13_2116934067463856128",
+          "start": 248,
+          "url": "https://t.co/9Qy4CguOIt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116937248495288329",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2116934067463856128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "🎬 My first video edit!\n\nFinally finished my first editing project. Still learning, still experimenting, and hopefully getting better with every video.\n\nOne video a week. Let's see where this journey takes me. ✨\n\n#VideoEditing #FirstEdit #AnimeEdit https://t.co/9Qy4CguOIt"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 92624,
+        "height": 1440,
+        "media_key": "13_2116934067463856128",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2116934067463856128/img/U923jSzQ0kvFAwgk.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116934067463856128/vid/avc1/800x360/yM7DxkNwLJItrDzY.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2116934067463856128/pl/3XnA3jKdj692-4s3.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116934067463856128/vid/avc1/1600x720/QAawCo2sQohwTD2L.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116934067463856128/vid/avc1/600x270/uBPqN8B3CO3m_2s1.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2116934067463856128/vid/avc1/3200x1440/1e_3cHVJ9mswD8_r.mp4"
+          }
+        ],
+        "width": 3200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2116934067463856128"
+          ]
+        },
+        "author_id": "1791585754755350528",
+        "conversation_id": "2116937248495288329",
+        "created_at": "2026-11-01T16:55:45.000Z",
+        "display_text_range": [
+          0,
+          247
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T17:55:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116937248495288329"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 225,
+              "start": 212,
+              "tag": "VideoEditing"
+            },
+            {
+              "end": 236,
+              "start": 226,
+              "tag": "FirstEdit"
+            },
+            {
+              "end": 247,
+              "start": 237,
+              "tag": "AnimeEdit"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/9Qy4CguOIt",
+              "end": 271,
+              "expanded_url": "https://x.com/RainLemon0715/status/2116937248495288329/video/1",
+              "media_key": "13_2116934067463856128",
+              "start": 248,
+              "url": "https://t.co/9Qy4CguOIt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116937248495288329",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2116934067463856128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🎬 My first video edit!\n\nFinally finished my first editing project. Still learning, still experimenting, and hopefully getting better with every video.\n\nOne video a week. Let's see where this journey takes me. ✨\n\n#VideoEditing #FirstEdit #AnimeEdit https://t.co/9Qy4CguOIt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2116937248495288329",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5355,
+          "following_count": 342,
+          "like_count": 8535,
+          "listed_count": 4,
+          "media_count": 389,
+          "tweet_count": 2777
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

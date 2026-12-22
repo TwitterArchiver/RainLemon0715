@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124773971363319808"
+      ]
+    },
+    "author_id": "1791585754755350528",
+    "conversation_id": "2124773980385190286",
+    "created_at": "2026-11-23T07:56:07.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T08:56:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124773980385190286"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/6y5umigvws",
+          "end": 86,
+          "expanded_url": "https://x.com/RainLemon0715/status/2124773980385190286/photo/1",
+          "media_key": "3_2124773971363319808",
+          "start": 63,
+          "url": "https://t.co/6y5umigvws"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124773980385190286",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124773971363319808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "GPT的外包工:\n通义千问\n我怎么说干这么多活额度一动不动呢\n我刚想夸夸来着，结果手机收到了千问办公额度耗尽的提示\n😨😨😨😨 https://t.co/6y5umigvws"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 989,
+        "media_key": "3_2124773971363319808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy2q18bUAAyW2E.jpg",
+        "width": 966
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124773971363319808"
+          ]
+        },
+        "author_id": "1791585754755350528",
+        "conversation_id": "2124773980385190286",
+        "created_at": "2026-11-23T07:56:07.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T08:56:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124773980385190286"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6y5umigvws",
+              "end": 86,
+              "expanded_url": "https://x.com/RainLemon0715/status/2124773980385190286/photo/1",
+              "media_key": "3_2124773971363319808",
+              "start": 63,
+              "url": "https://t.co/6y5umigvws"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124773980385190286",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124773971363319808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "GPT的外包工:\n通义千问\n我怎么说干这么多活额度一动不动呢\n我刚想夸夸来着，结果手机收到了千问办公额度耗尽的提示\n😨😨😨😨 https://t.co/6y5umigvws"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2124773980385190286",
+        "name": "妤蓁🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5444,
+          "following_count": 355,
+          "like_count": 8554,
+          "listed_count": 4,
+          "media_count": 417,
+          "tweet_count": 2868
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

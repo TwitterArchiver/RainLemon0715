@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114511464950317056",
+        "3_2114511480293076992",
+        "3_2114511492896980992"
+      ]
+    },
+    "author_id": "1791585754755350528",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2114511503235973330",
+    "created_at": "2026-10-26T00:16:42.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T01:16:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114511503235973330"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/7gPYTiwpXg",
+          "end": 91,
+          "expanded_url": "https://x.com/RainLemon0715/status/2114511503235973330/photo/1",
+          "media_key": "3_2114511464950317056",
+          "start": 68,
+          "url": "https://t.co/7gPYTiwpXg"
+        },
+        {
+          "display_url": "pic.x.com/7gPYTiwpXg",
+          "end": 91,
+          "expanded_url": "https://x.com/RainLemon0715/status/2114511503235973330/photo/1",
+          "media_key": "3_2114511480293076992",
+          "start": 68,
+          "url": "https://t.co/7gPYTiwpXg"
+        },
+        {
+          "display_url": "pic.x.com/7gPYTiwpXg",
+          "end": 91,
+          "expanded_url": "https://x.com/RainLemon0715/status/2114511503235973330/photo/1",
+          "media_key": "3_2114511492896980992",
+          "start": 68,
+          "url": "https://t.co/7gPYTiwpXg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114511503235973330",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114511464950317056"
+      },
+      {
+        "media_key": "3_2114511480293076992"
+      },
+      {
+        "media_key": "3_2114511492896980992"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "“我啊，希望自己能做一个普通的女孩子。”\n“普通的读完大学，普通的就职，普通的结婚，普通的生子。”\n“我觉得这样的人生，就很幸福了。” https://t.co/7gPYTiwpXg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2040,
+        "media_key": "3_2114511464950317056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhA-WXawAAGGmg.jpg",
+        "width": 3637
+      },
+      {
+        "height": 2158,
+        "media_key": "3_2114511480293076992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhA_PhasAAGkRF.jpg",
+        "width": 3838
+      },
+      {
+        "height": 2158,
+        "media_key": "3_2114511492896980992",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVhA_-ebAAAQMP6.jpg",
+        "width": 3838
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114511464950317056",
+            "3_2114511480293076992",
+            "3_2114511492896980992"
+          ]
+        },
+        "author_id": "1791585754755350528",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2114511503235973330",
+        "created_at": "2026-10-26T00:16:42.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T01:16:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114511503235973330"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7gPYTiwpXg",
+              "end": 91,
+              "expanded_url": "https://x.com/RainLemon0715/status/2114511503235973330/photo/1",
+              "media_key": "3_2114511464950317056",
+              "start": 68,
+              "url": "https://t.co/7gPYTiwpXg"
+            },
+            {
+              "display_url": "pic.x.com/7gPYTiwpXg",
+              "end": 91,
+              "expanded_url": "https://x.com/RainLemon0715/status/2114511503235973330/photo/1",
+              "media_key": "3_2114511480293076992",
+              "start": 68,
+              "url": "https://t.co/7gPYTiwpXg"
+            },
+            {
+              "display_url": "pic.x.com/7gPYTiwpXg",
+              "end": 91,
+              "expanded_url": "https://x.com/RainLemon0715/status/2114511503235973330/photo/1",
+              "media_key": "3_2114511492896980992",
+              "start": 68,
+              "url": "https://t.co/7gPYTiwpXg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114511503235973330",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114511464950317056"
+          },
+          {
+            "media_key": "3_2114511480293076992"
+          },
+          {
+            "media_key": "3_2114511492896980992"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "“我啊，希望自己能做一个普通的女孩子。”\n“普通的读完大学，普通的就职，普通的结婚，普通的生子。”\n“我觉得这样的人生，就很幸福了。” https://t.co/7gPYTiwpXg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2114511503235973330",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2111770991395574143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108776332746473472/NOfFgVTb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5134,
+          "following_count": 337,
+          "like_count": 8391,
+          "listed_count": 3,
+          "media_count": 377,
+          "tweet_count": 2669
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

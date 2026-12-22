@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2111918435877720405",
+    "created_at": "2026-10-19T08:46:59.000Z",
+    "display_text_range": [
+      29,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T09:46:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112103203340996862"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1953337039510003712",
+          "start": 0,
+          "username": "thsottiaux"
+        },
+        {
+          "end": 28,
+          "id": "2018144705448730624",
+          "start": 12,
+          "username": "littlelion_love"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112103203340996862",
+    "in_reply_to_user_id": "1953337039510003712",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111918635849801739",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@thsottiaux @littlelion_love Just finished listening and followed Tibo right away."
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2111918435877720405",
+        "created_at": "2026-10-19T08:46:59.000Z",
+        "display_text_range": [
+          29,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T09:46:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112103203340996862"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1953337039510003712",
+              "start": 0,
+              "username": "thsottiaux"
+            },
+            {
+              "end": 28,
+              "id": "2018144705448730624",
+              "start": 12,
+              "username": "littlelion_love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112103203340996862",
+        "in_reply_to_user_id": "1953337039510003712",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111918635849801739",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@thsottiaux @littlelion_love Just finished listening and followed Tibo right away."
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1953337039510003712",
+        "conversation_id": "2111918435877720405",
+        "created_at": "2026-10-18T20:33:34.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T21:33:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111918635849801739"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2018144705448730624",
+              "start": 0,
+              "username": "littlelion_love"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111918635849801739",
+        "in_reply_to_user_id": "2018144705448730624",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 57548,
+          "like_count": 885,
+          "quote_count": 0,
+          "reply_count": 47,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111918435877720405",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@littlelion_love We’ll see"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2112103203340996862",
+        "name": "🍥雨檬&妤蓁🏳️‍⚧️🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2111770991395574143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108776332746473472/NOfFgVTb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5078,
+          "following_count": 338,
+          "like_count": 8313,
+          "listed_count": 3,
+          "media_count": 371,
+          "tweet_count": 2655
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-07T06:07:07.000Z",
+        "description": "Codex & ChatGPT @OpenAI",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 16,
+                "username": "OpenAI"
+              }
+            ]
+          }
+        },
+        "id": "1953337039510003712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112049026636103954",
+        "name": "Tibo",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093807917833281537/2yBgpwVV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 893500,
+          "following_count": 76,
+          "like_count": 10487,
+          "listed_count": 4071,
+          "media_count": 154,
+          "tweet_count": 3366
+        },
+        "url": "",
+        "username": "thsottiaux",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-02T02:09:45.000Z",
+        "description": "AI研究\nChatGPT pro 深度\n艺术\n视频剪辑",
+        "id": "2018144705448730624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112082530082197885",
+        "name": "dodge",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2018144705448730624/1788767410",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096868551739265024/QUb0g4XW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2441,
+          "following_count": 2750,
+          "like_count": 10201,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 2304
+        },
+        "url": "",
+        "username": "littlelion_love",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

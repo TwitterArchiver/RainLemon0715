@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2109652263035928652",
+    "created_at": "2026-10-12T15:42:48.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T16:42:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109671132198850683"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1944674675227054081",
+          "start": 0,
+          "username": "chengqing198"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109671132198850683",
+    "in_reply_to_user_id": "1944674675227054081",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109652263035928652",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chengqing198 那跨之后玩是什么？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 584,
+        "media_key": "3_2109652252936024065",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUb9i-_asAEEmsX.jpg",
+        "width": 780
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2109652263035928652",
+        "created_at": "2026-10-12T15:42:48.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:42:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109671132198850683"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1944674675227054081",
+              "start": 0,
+              "username": "chengqing198"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109671132198850683",
+        "in_reply_to_user_id": "1944674675227054081",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109652263035928652",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chengqing198 那跨之后玩是什么？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109652252936024065"
+          ]
+        },
+        "author_id": "1944674675227054081",
+        "conversation_id": "2109652263035928652",
+        "created_at": "2026-10-12T14:27:49.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T15:27:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109652263035928652"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 136,
+              "start": 131,
+              "tag": "舞萌dx"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oMA0xx30GX",
+              "end": 160,
+              "expanded_url": "https://x.com/chengqing198/status/2109652263035928652/photo/1",
+              "media_key": "3_2109652252936024065",
+              "start": 137,
+              "url": "https://t.co/oMA0xx30GX"
+            }
+          ]
+        },
+        "geo": {
+          "place_id": "07fefc42d1da90c0"
+        },
+        "id": "2109652263035928652",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109652252936024065"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 136,
+                "start": 131,
+                "tag": "舞萌dx"
+              }
+            ]
+          },
+          "text": "我一直觉得 迪拉熊就是舞萌机的设定 非常的儿童邪典，这里我给出三个可怕的都市传说版本：\n\n1，可怜的小熊：迪拉熊是一种可怜可爱的小熊被人绑起来塞进舞萌机里，天天被人打，但是不能动又不能叫，只能摸摸流泪。\n\n2，伪装的妖怪：滴蜡熊是一种吃小孩的妖怪，伪装成一种叫 #舞萌dx 的游戏机，诱惑小朋友们来玩，最后吃掉他们。\n\n3，霸之意志：迪拉熊生前是一名被校园霸凌的跨性别者，被人关机洗衣机里拍打惊吓致死，冤魂变成了迪拉熊-舞萌dx游戏机，诱惑那些霸凌者的后代来玩，孩子们玩着玩着都变成了跨性别者。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 200,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我一直觉得 迪拉熊就是舞萌机的设定 非常的儿童邪典，这里我给出三个可怕的都市传说版本：\n\n1，可怜的小熊：迪拉熊是一种可怜可爱的小熊被人绑起来塞进舞萌机里，天天被人打，但是不能动又不能叫，只能摸摸流泪。\n\n2，伪装的妖怪：滴蜡熊是一种吃小孩的妖怪，伪装成一种叫 #舞萌dx https://t.co/oMA0xx30GX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我曾踏足山巅，也曾进入低谷，二者都使我受益良多”（兼职糖果商人哦）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 113,
+                "start": 104,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2109671132198850683",
+        "name": "🍥雨檬&妤蓁🏳️‍⚧️🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2105912773410795966",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108776332746473472/NOfFgVTb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5045,
+          "following_count": 336,
+          "like_count": 8485,
+          "listed_count": 4,
+          "media_count": 355,
+          "tweet_count": 2625
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-14T08:26:02.000Z",
+        "description": "术后mtf已改证，生态学读博中，爱昆虫爱摄影，＋v🚪zfb口令IZB",
+        "id": "1944674675227054081",
+        "is_identity_verified": false,
+        "location": "Lao People's Democratic Republ",
+        "most_recent_tweet_id": "2109669870967366107",
+        "name": "🍥酸奶大福🍥",
+        "pinned_tweet_id": "2017963789057237413",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944674675227054081/1790760630",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013281816107458560/U2_eBVQM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10226,
+          "following_count": 121,
+          "like_count": 84,
+          "listed_count": 47,
+          "media_count": 272,
+          "tweet_count": 813
+        },
+        "url": "",
+        "username": "chengqing198",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

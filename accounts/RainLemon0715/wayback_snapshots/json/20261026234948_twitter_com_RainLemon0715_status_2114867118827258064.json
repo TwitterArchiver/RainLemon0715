@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2114867118827258064",
+    "created_at": "2026-10-26T23:49:48.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T00:49:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114867118827258064"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/fake_fuji/stat…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/fake_fuji/status/2114713788964630838",
+          "start": 10,
+          "url": "https://t.co/Y189Oc3yZW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114867118827258064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 3,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114713788964630838",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "没有麦当劳😭😭😭😭 https://t.co/Y189Oc3yZW"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2114867118827258064",
+        "created_at": "2026-10-26T23:49:48.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T00:49:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114867118827258064"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fake_fuji/stat…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/fake_fuji/status/2114713788964630838",
+              "start": 10,
+              "url": "https://t.co/Y189Oc3yZW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114867118827258064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114713788964630838",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "没有麦当劳😭😭😭😭 https://t.co/Y189Oc3yZW"
+      },
+      {
+        "article": {
+          "cover_media": "3_2114687913338540032",
+          "plain_text": "这篇写给处于经济困境的学生群体，如果你经济窘迫、或者遭遇家庭断供难以维持生活，期许给你一些帮助\n首先谈谈工资吧，北京这边的工资是17.5/h，而我老家石家庄那边12.5/h，其他地区依照经济发展状况而定，不过如果每个月工作超过167h，超时部分1.5倍工资算，在法定加日上班（比如五一、十一）有三倍工资，兼职和全职都是如此，如果能够晋升品牌大使或者实习经理，工资会高一点\n福利：\n上班时有员工餐，员工点餐的话按照一般价格的一半，不过得看店长脸色，一般餐价不会超过20块（打折后），周六上班的话，有免费的午餐，不过顶多给你一套巨无霸（30块）\n准备条件：\n居民身份证、当地医院的健康证（150块，仅有的成本）、一张农业银行一类卡（用来收工资）、一条黑色裤子和一双黑色鞋子作为工装\n如何自荐入职？\n这里还是劝大家大胆一点，主动去店里找店长问招聘情况，一般店长穿灰色制服或深蓝色制服，大多情况是店里工作人员最胖的那位（草），向她说明自己的情况：“我是xxx的学生，想来找一份兼职，请问还招人吗？”如果你休学或者辍学当然也可以这样说，你是来打工赚钱的，不是来卖学历的\n如果店长说考虑一下，请你不要犹豫，赶紧加上店长的联系方式，最好是微信，回去后你可以在微信上继续软磨硬泡，我当时就是在微信上说了自己的情况，店长第二天和我说：“看你挺诚恳的，就来试工吧，过几天会有短信发给你的，收到短信后再来试工”\n这时候店长会发给你一个链接，是入职申请的链接，根据提示填写信息即可，接下来肯定能收到短信提醒\n很多朋友比较社恐，直接选择在线上官方通道报名入职，这里面的抽签概率很大，麦当劳开设的位置一般人流量很多的，所以求职者很多，你的申请很可能石沉大海\n所以还是请大胆一点吧，努力迈出这一步，这个世界在逼着你完成社会化，确实是一种无奈呢\n不过呢，还是要观察一下，同一个地区有很多家麦当劳，一定要选人少的，别像我那样选了最繁华路段的门店，每天累到虚脱，连自慰的力气都没了\n试工期\n一般不超过一周，你就会收到试工的短信，你在平台上约定好时间和门店，穿上黑色裤子和黑色鞋子前去试工，时长两个小时，试工结束后，会给你一张三十元的代金券作为报酬\n正式工作后你会获得自己的专属铭牌和工作服（黑色背心）\n一般试工的工作是擦桌子、收餐盘、扫扫地，都是很清闲、不需要太高技术含量的工作\n试工结束后，就可以找店长签合同（劳动合同，这种公司一般不会坑人的），一般签署的是一年期限，不过小时工可以随时辞职\n排班时间都是根据自己的情况择定，每天不超过7h，每个周日将下周的排班发给店长，如果有事情只需要通知店长无法上班即可\n接下来线上培训课程完成就可以上岗了\n正式员工\n入职后，那才是真正的辛苦，工作时间只能站着，工作两个小时休息半小时，一天只能休息一次，站一整天腿酸痛，浑身虚脱\n一般新员工分配的是后厨区域，这里的工作有：清洗区、煎区、炸区、流水区（制作汉堡）\n这些区域的工作，员工必须都要学会，基本上一个人负责两个区域，小藤当时负责的是煎区，负责煎牛肉、猪柳饼、培根，每种肉的煎法都不同，得学会如何操作煎炉\n另外每个员工必须学会流水线，即制作汉堡，每个汉堡的配方（比如什么样的面包、什么样的生菜、肉饼）、用什么包装......都要牢记清楚\n打工两个月，各种汉堡的配方早就烂熟于心了，从那以后吃麦当劳，店里的员工都会给我惊喜，比如配料用错了......\n如果你学习的很快，同事们也会教给你更多的技能，如果你学不会，大家也会包容的，帮你纠正过来\n当时我还和炸区的伙伴学会了裹粉和炸鸡排炸薯条，客流量大时，他们忙不来，都是我帮他们出货的，如果他们出不了货，我流水线这边也会受阻碍，尤其是麦当劳招牌的麦辣鸡腿堡\n25年六一儿童节那天，来了很多孩子，我开启了暴走模式，十分钟内做完了二十个麦辣鸡腿堡，关键是全部的过程都是我做的，包括炸鸡、烤面包（我简直是超人）\n忘了提一句，后厨经常需要从冷库中补货，夏天去冷库取东西真的很爽（还可以摸鱼）\n写在最后\n麦当劳的工作绝对算不上清闲，但至少算是体力劳动中工作环境很干净、人际关系顶和谐的了，不会有老板辱骂员工、随意克扣工钱之类的事情\n攻略到这里结束啦，感谢观看，只希望这篇文章能帮到处于困境的你，这种生活确实很苦，但是它给予了我经济上的自由，获得打理自己人生的权利，我不喜欢将它升华或者将这段经历拿来炫耀，每个人都要面对生活的窘迫，而小藤我，想做你的小太阳，帮你照亮前方",
+          "preview_text": "这篇写给处于经济困境的学生群体，如果你经济窘迫、或者遭遇家庭断供难以维持生活，期许给你一些帮助",
+          "title": "小藤打工志：麦当劳攻略篇"
+        },
+        "attachments": {},
+        "author_id": "4313176880",
+        "conversation_id": "2114713788964630838",
+        "created_at": "2026-10-26T13:40:31.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:40:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114713788964630838"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2114…",
+              "end": 134,
+              "expanded_url": "https://x.com/i/article/2114687873694023680",
+              "start": 111,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2114687873694023680",
+              "url": "https://t.co/kcsEY0on80"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114713788964630838",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 4350,
+          "like_count": 37,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "刚上推时，就开始关注mtf圈子，见到很多mtf被家暴、送扭转机构......悲剧不断，就开始反思自己：倘若有一天我也面临这种情况，该怎么办？期许这篇文章给予你力量\n\n当然....送给全部的粉丝\n\n尽管是一些微不足道的建议 https://t.co/kcsEY0on80"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2114867118827258064",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2111770991395574143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5152,
+          "following_count": 337,
+          "like_count": 8412,
+          "listed_count": 3,
+          "media_count": 377,
+          "tweet_count": 2675
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-11-21T15:14:23.000Z",
+        "description": "| 星穹阑珊，草野风动，斯人舞萤，其名为藤｜叫我小藤就行｜My beloved @nationalpurevf4｜Luv NASA｜love the world🇺🇳｜正在学习的语言：🇯🇵🇬🇧🇩🇪｜外语账号：@hoshino_fuji | 只想要你听到我 |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "nationalpurevf4"
+              },
+              {
+                "end": 116,
+                "start": 103,
+                "username": "hoshino_fuji"
+              }
+            ]
+          }
+        },
+        "id": "4313176880",
+        "is_identity_verified": false,
+        "location": "真理子怀里",
+        "most_recent_tweet_id": "2114863199082446972",
+        "name": "星野ふじ",
+        "pinned_tweet_id": "2092544341155979326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4313176880/1787735483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092628974954504192/4swLS2sK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5644,
+          "following_count": 1253,
+          "like_count": 3509,
+          "listed_count": 5,
+          "media_count": 596,
+          "tweet_count": 2131
+        },
+        "url": "",
+        "username": "fake_fuji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

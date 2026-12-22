@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2130832270521213095",
+    "created_at": "2026-12-10T06:14:04.000Z",
+    "display_text_range": [
+      15,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T07:14:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130908889646592253"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1100332829232095234",
+          "start": 0,
+          "username": "Tamakifox4444"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130908889646592253",
+    "in_reply_to_user_id": "1100332829232095234",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130832270521213095",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Tamakifox4444 现在只抽象\n偶然发癫"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 467,
+        "media_key": "3_2130832264460480512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZI8p6cbsAAalBK.jpg",
+        "width": 570
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2130832270521213095",
+        "created_at": "2026-12-10T06:14:04.000Z",
+        "display_text_range": [
+          15,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T07:14:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130908889646592253"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1100332829232095234",
+              "start": 0,
+              "username": "Tamakifox4444"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130908889646592253",
+        "in_reply_to_user_id": "1100332829232095234",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130832270521213095",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tamakifox4444 现在只抽象\n偶然发癫"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130832264460480512"
+          ]
+        },
+        "author_id": "1100332829232095234",
+        "conversation_id": "2130832270521213095",
+        "created_at": "2026-12-10T01:09:36.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T02:09:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130832270521213095"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 3,
+              "start": 0,
+              "tag": "药娘"
+            },
+            {
+              "end": 8,
+              "start": 4,
+              "tag": "mtf"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/gt5YjB3PTt",
+              "end": 160,
+              "expanded_url": "https://x.com/Tamakifox4444/status/2130832270521213095/photo/1",
+              "media_key": "3_2130832264460480512",
+              "start": 137,
+              "url": "https://t.co/gt5YjB3PTt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130832270521213095",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2130832264460480512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 3,
+                "start": 0,
+                "tag": "药娘"
+              },
+              {
+                "end": 8,
+                "start": 4,
+                "tag": "mtf"
+              }
+            ]
+          },
+          "text": "#药娘 #mtf\n你究竟是真的心理认同为女性？还是想要被当做“弱者”、被保护、被原谅、被珍惜、不想承担莫须有的责任所以想通过这种方式新生。\n甚至有不少人提到是因为小时候父亲极度不可靠，只能带来不安，而母亲是避风港，导致的“绝对不要成为父亲这样的人，我要成为母亲这样的人。”\n可不管如如何我们是想变得更好对吧？善良包容，想变得更好看，想被喜欢，想接纳他人。\n那hrt后你做什么了，emo发帖，od，求抱抱，错的是世界，搞一堆名词特殊化，仇恨，对立，搞小团体？\n很多时候真的觉得大家做的事和期望的目标毫无关联。\n就算不提hrt，也想做一个不被讨厌的人不是吗，明明说着想要被关注，想要被喜欢，为什么只能口头上求抱抱却一直做糟糕的事呢？\n有试着学过化妆，好好研究穿搭把自己打扮一下吗？有好好护肤吗？甚至说有好好的把自己收拾干净吗？颜值确实天生的占很大一部分，但有些朋友咱起码把脸洗干净，长指甲缝的黑泥洗一下吧。\n确实很多人因为抑郁症状，还有社会家庭学校等等大量大量的外界因素，生活完全是一滩烂泥，甚至说活着已经很累了，并不能全心全意去让自己变得更好，可你天天刷帖子求关注诉说痛苦有的是时间和精力啊。\n多爱护自己一些，不管是身体还是心理，尽量别去卖淫，别去甘愿被PUA支配，别被精神药物控制身心。\n在有可能的前提下，更珍惜一点自己吧，确实每个人有每个人的难处，但还是希望大家身心健康。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 1274,
+          "like_count": 44,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "#药娘 #mtf\n你究竟是真的心理认同为女性？还是想要被当做“弱者”、被保护、被原谅、被珍惜、不想承担莫须有的责任所以想通过这种方式新生。\n甚至有不少人提到是因为小时候父亲极度不可靠，只能带来不安，而母亲是避风港，导致的“绝对不要成为父亲这样的人，我要成为母亲这样的人。” https://t.co/gt5YjB3PTt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8，大证2026.11.30｜家长态度不明｜|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 126,
+                "start": 117,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "未来，新生",
+        "most_recent_tweet_id": "2130908889646592253",
+        "name": "妤蓁🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5549,
+          "following_count": 410,
+          "like_count": 8920,
+          "listed_count": 5,
+          "media_count": 435,
+          "tweet_count": 3041
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-26T09:52:44.000Z",
+        "description": "🍥宅家不出门的ts小说作者一枚。",
+        "id": "1100332829232095234",
+        "is_identity_verified": false,
+        "location": "Shibuya-ku, Tokyo",
+        "most_recent_tweet_id": "2130890676426703014",
+        "name": "鬼狐子🏳️‍⚧️",
+        "pinned_tweet_id": "2130627019402862856",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1100332829232095234/1794650858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129815044871585792/pSH60ahZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 611,
+          "following_count": 1925,
+          "like_count": 5727,
+          "listed_count": 3,
+          "media_count": 217,
+          "tweet_count": 1533
+        },
+        "url": "",
+        "username": "Tamakifox4444",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

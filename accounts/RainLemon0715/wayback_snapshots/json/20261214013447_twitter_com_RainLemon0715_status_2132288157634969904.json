@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2132160111594582338",
+    "created_at": "2026-12-14T01:34:47.000Z",
+    "display_text_range": [
+      10,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T02:34:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132288157634969904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1882671462210998272",
+          "start": 0,
+          "username": "HosinoEJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132288157634969904",
+    "in_reply_to_user_id": "1882671462210998272",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132160111594582338",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HosinoEJ 捏捏"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2132160099225591808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZb0UEaaYAA_FAx.jpg",
+        "width": 470
+      },
+      {
+        "height": 1024,
+        "media_key": "3_2132160098319626241",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZb0UBCacAEb3jU.jpg",
+        "width": 471
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2132160111594582338",
+        "created_at": "2026-12-14T01:34:47.000Z",
+        "display_text_range": [
+          10,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T02:34:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132288157634969904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1882671462210998272",
+              "start": 0,
+              "username": "HosinoEJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132288157634969904",
+        "in_reply_to_user_id": "1882671462210998272",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132160111594582338",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HosinoEJ 捏捏"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2132160099225591808",
+            "3_2132160098319626241"
+          ]
+        },
+        "author_id": "1882671462210998272",
+        "conversation_id": "2132160111594582338",
+        "created_at": "2026-12-13T17:05:58.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T18:05:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132160111594582338"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mzCAoPF5x9",
+              "end": 32,
+              "expanded_url": "https://x.com/HosinoEJ/status/2132160111594582338/photo/1",
+              "media_key": "3_2132160099225591808",
+              "start": 9,
+              "url": "https://t.co/mzCAoPF5x9"
+            },
+            {
+              "display_url": "pic.x.com/mzCAoPF5x9",
+              "end": 32,
+              "expanded_url": "https://x.com/HosinoEJ/status/2132160111594582338/photo/2",
+              "media_key": "3_2132160098319626241",
+              "start": 9,
+              "url": "https://t.co/mzCAoPF5x9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132160111594582338",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2132160099225591808"
+          },
+          {
+            "media_key": "3_2132160098319626241"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 79,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天唯一的好消息 https://t.co/mzCAoPF5x9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Les｜持证含糖，hrt21.1.8，大证2026.11.30｜家长态度不明｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“Never say goodbye！永不告别，永不再见！”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 112,
+                "start": 103,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "未来，新生",
+        "most_recent_tweet_id": "2132288157634969904",
+        "name": "妤蓁🍥",
+        "pinned_tweet_id": "2130913405162930617",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5548,
+          "following_count": 415,
+          "like_count": 8934,
+          "listed_count": 5,
+          "media_count": 439,
+          "tweet_count": 3055
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-24T06:07:32.000Z",
+        "description": "https://t.co/mUAaffuBHz 站長 |藍v互關（僅trans和lesbian\ncardSpot：https://t.co/WXSwopk0ps",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "MTF.LGBT",
+                "end": 23,
+                "expanded_url": "http://MTF.LGBT",
+                "start": 0,
+                "url": "https://t.co/mUAaffuBHz"
+              },
+              {
+                "display_url": "cardspot.mtf.lgbt/@HosinoNeko",
+                "end": 80,
+                "expanded_url": "https://cardspot.mtf.lgbt/@HosinoNeko",
+                "start": 57,
+                "url": "https://t.co/WXSwopk0ps"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mtf.lgbt",
+                "end": 23,
+                "expanded_url": "https://mtf.lgbt",
+                "start": 0,
+                "url": "https://t.co/zzskjhUpGu"
+              }
+            ]
+          }
+        },
+        "id": "1882671462210998272",
+        "is_identity_verified": false,
+        "location": "TaiPei",
+        "most_recent_tweet_id": "2132282374906106219",
+        "name": "HosinoNeko",
+        "pinned_tweet_id": "2104926841668768056",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1882671462210998272/1744719573",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125788212186824704/PXbjDtZ8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1408,
+          "following_count": 684,
+          "like_count": 5435,
+          "listed_count": 3,
+          "media_count": 1119,
+          "tweet_count": 5577
+        },
+        "url": "https://t.co/zzskjhUpGu",
+        "username": "HosinoEJ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

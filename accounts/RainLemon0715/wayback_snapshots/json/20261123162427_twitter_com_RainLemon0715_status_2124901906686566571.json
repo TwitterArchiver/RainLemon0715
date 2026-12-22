@@ -1,0 +1,379 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2124580893931323851",
+    "created_at": "2026-11-23T16:24:27.000Z",
+    "display_text_range": [
+      14,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T17:24:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124901906686566571"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "164224930",
+          "start": 0,
+          "username": "MinakoOikawa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124901906686566571",
+    "in_reply_to_user_id": "164224930",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124580893931323851",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MinakoOikawa 姐姐本身就在发光呀！\n很亮\n很温暖"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 646,
+        "media_key": "3_2124580253389688832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwGe-QaEAAf3br.png",
+        "width": 644
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2124580564481224704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwGxFKaMAA7CON.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2124580648065302528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwG18iaAAAr9BV.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2124580719620210688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwG6HGbQAAxeYN.jpg",
+        "width": 2560
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2124580829154443264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXwHAfJbAAADXgl.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2124580893931323851",
+        "created_at": "2026-11-23T16:24:27.000Z",
+        "display_text_range": [
+          14,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T17:24:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124901906686566571"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "164224930",
+              "start": 0,
+              "username": "MinakoOikawa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124901906686566571",
+        "in_reply_to_user_id": "164224930",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124580893931323851",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MinakoOikawa 姐姐本身就在发光呀！\n很亮\n很温暖"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124580253389688832",
+            "3_2124580564481224704",
+            "3_2124580648065302528",
+            "3_2124580719620210688",
+            "3_2124580829154443264"
+          ]
+        },
+        "author_id": "164224930",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124580893931323851",
+        "created_at": "2026-11-22T19:08:52.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T20:08:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124580893931323851"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HkDv0bAbwB",
+              "end": 101,
+              "expanded_url": "https://x.com/MinakoOikawa/status/2124580893931323851/photo/1",
+              "media_key": "3_2124580253389688832",
+              "start": 78,
+              "url": "https://t.co/HkDv0bAbwB"
+            },
+            {
+              "display_url": "pic.x.com/HkDv0bAbwB",
+              "end": 101,
+              "expanded_url": "https://x.com/MinakoOikawa/status/2124580893931323851/photo/2",
+              "media_key": "3_2124580564481224704",
+              "start": 78,
+              "url": "https://t.co/HkDv0bAbwB"
+            },
+            {
+              "display_url": "pic.x.com/HkDv0bAbwB",
+              "end": 101,
+              "expanded_url": "https://x.com/MinakoOikawa/status/2124580893931323851/photo/3",
+              "media_key": "3_2124580648065302528",
+              "start": 78,
+              "url": "https://t.co/HkDv0bAbwB"
+            },
+            {
+              "display_url": "pic.x.com/HkDv0bAbwB",
+              "end": 101,
+              "expanded_url": "https://x.com/MinakoOikawa/status/2124580893931323851/photo/4",
+              "media_key": "3_2124580719620210688",
+              "start": 78,
+              "url": "https://t.co/HkDv0bAbwB"
+            },
+            {
+              "display_url": "pic.x.com/HkDv0bAbwB",
+              "end": 101,
+              "expanded_url": "https://x.com/MinakoOikawa/status/2124580893931323851/photo/5",
+              "media_key": "3_2124580829154443264",
+              "start": 78,
+              "url": "https://t.co/HkDv0bAbwB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124580893931323851",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124580253389688832"
+          },
+          {
+            "media_key": "3_2124580564481224704"
+          },
+          {
+            "media_key": "3_2124580648065302528"
+          },
+          {
+            "media_key": "3_2124580719620210688"
+          },
+          {
+            "media_key": "3_2124580829154443264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 19204,
+          "like_count": 328,
+          "quote_count": 1,
+          "reply_count": 40,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "。。呜呜呜。。被分析的一阵见血了。。可是尽管如此。。我也希望。。。我也希望伪物也能用伪物的方式去闪耀。。。去照亮那些需要真正光芒的人啊啊啊啊。。。。 —— https://t.co/HkDv0bAbwB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2124901906686566571",
+        "name": "妤蓁🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5469,
+          "following_count": 358,
+          "like_count": 8619,
+          "listed_count": 4,
+          "media_count": 417,
+          "tweet_count": 2886
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T10:19:29.000Z",
+        "description": "Yet another Dev Rel @Kimi_Moonshot / Prev. SWE @Google / 空手道應酬 /  OIer / Cosplay / My views / HRT since 2022.11.12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 34,
+                "start": 20,
+                "username": "Kimi_Moonshot"
+              },
+              {
+                "end": 54,
+                "start": 47,
+                "username": "Google"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "shuizilong.com",
+                "end": 23,
+                "expanded_url": "http://www.shuizilong.com/",
+                "start": 0,
+                "url": "https://t.co/jcBGh2Sy3p"
+              }
+            ]
+          }
+        },
+        "id": "164224930",
+        "is_identity_verified": false,
+        "location": "Shanghai, China",
+        "most_recent_tweet_id": "2124704016617844760",
+        "name": "小島みなこ 🏳️‍⚧️",
+        "pinned_tweet_id": "2061913149675290987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164224930/1681246278",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1596711607845130240/1y4atMYq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29980,
+          "following_count": 6407,
+          "like_count": 100881,
+          "listed_count": 156,
+          "media_count": 2884,
+          "tweet_count": 70771
+        },
+        "url": "https://t.co/jcBGh2Sy3p",
+        "username": "MinakoOikawa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

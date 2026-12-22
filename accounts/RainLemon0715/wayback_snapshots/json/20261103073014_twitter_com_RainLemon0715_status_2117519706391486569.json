@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2117507598652223924",
+    "created_at": "2026-11-03T07:30:14.000Z",
+    "display_text_range": [
+      12,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T08:30:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117519706391486569"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2081830725364727809",
+          "start": 0,
+          "username": "QiNian1604"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117519706391486569",
+    "in_reply_to_user_id": "2081830725364727809",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117507598652223924",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@QiNian1604 怎么能侮辱撕这个动作呢？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2117507598652223924",
+        "created_at": "2026-11-03T07:30:14.000Z",
+        "display_text_range": [
+          12,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T08:30:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117519706391486569"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2081830725364727809",
+              "start": 0,
+              "username": "QiNian1604"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117519706391486569",
+        "in_reply_to_user_id": "2081830725364727809",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117507598652223924",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QiNian1604 怎么能侮辱撕这个动作呢？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2081830725364727809",
+        "conversation_id": "2117507598652223924",
+        "created_at": "2026-11-03T06:42:07.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T07:42:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117507598652223924"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117507598652223924",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 140,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "给唐毓文钱，不亚于把钱撕了☺️"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2117519706391486569",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5369,
+          "following_count": 342,
+          "like_count": 8544,
+          "listed_count": 4,
+          "media_count": 391,
+          "tweet_count": 2783
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-27T20:00:00.000Z",
+        "description": "| 無證含糖🍥 | 未出櫃 | 09年11月24日🎂 | 重抑 | 中焦 | 重人際關係敏感 | 邊緣型人格 | 創傷后應激障礙 | 26年7月24日🏳️‍⚧️ |［互fo］\n『家反黨』『天殘黨』『簡、繁中區』\n〔妹妹❤：@qian67068〕\n〔對象💕：@Zhezhi_QWQ〕\n【172cm】BMI：18.6",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 121,
+                "start": 111,
+                "username": "qian67068"
+              },
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Zhezhi_QWQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xhslink.cn/o/9Eno178tKK7",
+                "end": 23,
+                "expanded_url": "https://xhslink.cn/o/9Eno178tKK7",
+                "start": 0,
+                "url": "https://t.co/907XT11jSQ"
+              }
+            ]
+          }
+        },
+        "id": "2081830725364727809",
+        "is_identity_verified": false,
+        "location": "都市🌒",
+        "most_recent_tweet_id": "2117518784940625999",
+        "name": "念什酱🍧",
+        "pinned_tweet_id": "2113604306201129322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081830725364727809/1788755319",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114017656185696256/3rWbjRf2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 457,
+          "following_count": 252,
+          "like_count": 459,
+          "listed_count": 1,
+          "media_count": 97,
+          "tweet_count": 252
+        },
+        "url": "https://t.co/907XT11jSQ",
+        "username": "QiNian1604",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

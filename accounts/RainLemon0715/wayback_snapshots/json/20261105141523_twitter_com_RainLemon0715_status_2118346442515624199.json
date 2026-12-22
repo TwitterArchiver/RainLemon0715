@@ -1,0 +1,134 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1791585754755350528",
+    "conversation_id": "2118346442515624199",
+    "created_at": "2026-11-05T14:15:23.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T15:15:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118346442515624199"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2118346442515624199",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "我建议让高中生来上大学，因为他们起得早，早八不会旷。他们喜欢讲座，大学最不缺的就是讲座。他们还特别想上体育课，大学的体育课想旷都旷不掉。\n我建议让大学生去上幼儿园，因为他们需要充足的休息和简单的考试来准备实习。\n我建议让长辈们去上高中，因为他们觉少还总是懊悔自己年轻时没有好好学。\n我建议让幼儿园小朋友去上班，因为他们精力充沛活力无限，并且都想当大人。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我建议让高中生来上大学，因为他们起得早，早八不会旷。他们喜欢讲座，大学最不缺的就是讲座。他们还特别想上体育课，大学的体育课想旷都旷不掉。\n我建议让大学生去上幼儿园，因为他们需要充足的休息和简单的考试来准备实习。\n我建议让长辈们去上高中，因为他们觉少还总是懊悔自己年轻时没有好好学。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1791585754755350528",
+        "conversation_id": "2118346442515624199",
+        "created_at": "2026-11-05T14:15:23.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:15:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118346442515624199"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118346442515624199",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我建议让高中生来上大学，因为他们起得早，早八不会旷。他们喜欢讲座，大学最不缺的就是讲座。他们还特别想上体育课，大学的体育课想旷都旷不掉。\n我建议让大学生去上幼儿园，因为他们需要充足的休息和简单的考试来准备实习。\n我建议让长辈们去上高中，因为他们觉少还总是懊悔自己年轻时没有好好学。\n我建议让幼儿园小朋友去上班，因为他们精力充沛活力无限，并且都想当大人。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我建议让高中生来上大学，因为他们起得早，早八不会旷。他们喜欢讲座，大学最不缺的就是讲座。他们还特别想上体育课，大学的体育课想旷都旷不掉。\n我建议让大学生去上幼儿园，因为他们需要充足的休息和简单的考试来准备实习。\n我建议让长辈们去上高中，因为他们觉少还总是懊悔自己年轻时没有好好学。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2118346442515624199",
+        "name": "妤蓁🏳️‍⚧️🍥🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2116802837103661493",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114732686757740544/cJK5b8Vd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5388,
+          "following_count": 343,
+          "like_count": 8554,
+          "listed_count": 4,
+          "media_count": 395,
+          "tweet_count": 2791
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
